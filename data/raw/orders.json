@@ -1,0 +1,4502 @@
+[
+  {
+    "order_id": "ORD00001",
+    "customer_id": "CUST0072",
+    "product_id": "PROD0001",
+    "quantity": 1,
+    "order_date": "2025-06-19",
+    "order_status": "CANCELLED",
+    "total_amount": 2605.62
+  },
+  {
+    "order_id": "ORD00002",
+    "customer_id": "CUST0089",
+    "product_id": "PROD0029",
+    "quantity": 2,
+    "order_date": "2026-09-06",
+    "order_status": "PLACED",
+    "total_amount": 908.06
+  },
+  {
+    "order_id": "ORD00003",
+    "customer_id": "CUST0048",
+    "product_id": "PROD0019",
+    "quantity": 5,
+    "order_date": "2026-03-30",
+    "order_status": "DELIVERED",
+    "total_amount": 4024.85
+  },
+  {
+    "order_id": "ORD00004",
+    "customer_id": "CUST0006",
+    "product_id": "PROD0010",
+    "quantity": 3,
+    "order_date": "2026-11-26",
+    "order_status": "CANCELLED",
+    "total_amount": 7849.11
+  },
+  {
+    "order_id": "ORD00005",
+    "customer_id": "CUST0006",
+    "product_id": "PROD0029",
+    "quantity": 3,
+    "order_date": "2025-12-08",
+    "order_status": "DELIVERED",
+    "total_amount": 1362.09
+  },
+  {
+    "order_id": "ORD00006",
+    "customer_id": "CUST0086",
+    "product_id": "PROD0004",
+    "quantity": 3,
+    "order_date": "2026-10-29",
+    "order_status": "DELIVERED",
+    "total_amount": 29950.17
+  },
+  {
+    "order_id": "ORD00007",
+    "customer_id": "CUST0053",
+    "product_id": "PROD0020",
+    "quantity": 2,
+    "order_date": "2026-09-29",
+    "order_status": "DELIVERED",
+    "total_amount": 1917.04
+  },
+  {
+    "order_id": "ORD00008",
+    "customer_id": "CUST0023",
+    "product_id": "PROD0029",
+    "quantity": 4,
+    "order_date": "2026-09-15",
+    "order_status": "PLACED",
+    "total_amount": 1816.12
+  },
+  {
+    "order_id": "ORD00009",
+    "customer_id": "CUST0043",
+    "product_id": "PROD0026",
+    "quantity": 4,
+    "order_date": "2025-12-31",
+    "order_status": "SHIPPED",
+    "total_amount": 3945.4
+  },
+  {
+    "order_id": "ORD00010",
+    "customer_id": "CUST0090",
+    "product_id": "PROD0004",
+    "quantity": 4,
+    "order_date": "2025-04-04",
+    "order_status": "DELIVERED",
+    "total_amount": 39933.56
+  },
+  {
+    "order_id": "ORD00011",
+    "customer_id": "CUST0029",
+    "product_id": "PROD0007",
+    "quantity": 4,
+    "order_date": "2026-07-25",
+    "order_status": "SHIPPED",
+    "total_amount": 5150.44
+  },
+  {
+    "order_id": "ORD00012",
+    "customer_id": "CUST0030",
+    "product_id": "PROD0008",
+    "quantity": 1,
+    "order_date": "2026-12-11",
+    "order_status": "PLACED",
+    "total_amount": 3233.39
+  },
+  {
+    "order_id": "ORD00013",
+    "customer_id": "CUST0043",
+    "product_id": "PROD0009",
+    "quantity": 1,
+    "order_date": "2026-01-31",
+    "order_status": "SHIPPED",
+    "total_amount": 2996.46
+  },
+  {
+    "order_id": "ORD00014",
+    "customer_id": "CUST0066",
+    "product_id": "PROD0013",
+    "quantity": 5,
+    "order_date": "2026-02-09",
+    "order_status": "CANCELLED",
+    "total_amount": 9837.9
+  },
+  {
+    "order_id": "ORD00015",
+    "customer_id": "CUST0015",
+    "product_id": "PROD0029",
+    "quantity": 3,
+    "order_date": "2025-09-16",
+    "order_status": "DELIVERED",
+    "total_amount": 1362.09
+  },
+  {
+    "order_id": "ORD00016",
+    "customer_id": "CUST0034",
+    "product_id": "PROD0002",
+    "quantity": 1,
+    "order_date": "2026-10-19",
+    "order_status": "SHIPPED",
+    "total_amount": 18484.87
+  },
+  {
+    "order_id": "ORD00017",
+    "customer_id": "CUST0041",
+    "product_id": "PROD0014",
+    "quantity": 5,
+    "order_date": "2026-05-30",
+    "order_status": "PLACED",
+    "total_amount": 17734.15
+  },
+  {
+    "order_id": "ORD00018",
+    "customer_id": "CUST0074",
+    "product_id": "PROD0007",
+    "quantity": 3,
+    "order_date": "2026-05-01",
+    "order_status": "DELIVERED",
+    "total_amount": 3862.83
+  },
+  {
+    "order_id": "ORD00019",
+    "customer_id": "CUST0001",
+    "product_id": "PROD0017",
+    "quantity": 5,
+    "order_date": "2026-11-07",
+    "order_status": "SHIPPED",
+    "total_amount": 30013.55
+  },
+  {
+    "order_id": "ORD00020",
+    "customer_id": "CUST0009",
+    "product_id": "PROD0022",
+    "quantity": 3,
+    "order_date": "2026-04-26",
+    "order_status": "DELIVERED",
+    "total_amount": 2533.38
+  },
+  {
+    "order_id": "ORD00021",
+    "customer_id": "CUST0016",
+    "product_id": "PROD0024",
+    "quantity": 3,
+    "order_date": "2026-09-18",
+    "order_status": "SHIPPED",
+    "total_amount": 2641.77
+  },
+  {
+    "order_id": "ORD00022",
+    "customer_id": "CUST0053",
+    "product_id": "PROD0011",
+    "quantity": 4,
+    "order_date": "2026-10-14",
+    "order_status": "DELIVERED",
+    "total_amount": 8174.12
+  },
+  {
+    "order_id": "ORD00023",
+    "customer_id": "CUST0025",
+    "product_id": "PROD0014",
+    "quantity": 4,
+    "order_date": "2026-04-19",
+    "order_status": "DELIVERED",
+    "total_amount": 14187.32
+  },
+  {
+    "order_id": "ORD00024",
+    "customer_id": "CUST0039",
+    "product_id": "PROD0013",
+    "quantity": 5,
+    "order_date": "2025-03-03",
+    "order_status": "SHIPPED",
+    "total_amount": 9837.9
+  },
+  {
+    "order_id": "ORD00025",
+    "customer_id": "CUST0027",
+    "product_id": "PROD0014",
+    "quantity": 5,
+    "order_date": "2026-06-25",
+    "order_status": "DELIVERED",
+    "total_amount": 17734.15
+  },
+  {
+    "order_id": "ORD00026",
+    "customer_id": "CUST0060",
+    "product_id": "PROD0015",
+    "quantity": 4,
+    "order_date": "2026-11-29",
+    "order_status": "SHIPPED",
+    "total_amount": 18067.72
+  },
+  {
+    "order_id": "ORD00027",
+    "customer_id": "CUST0061",
+    "product_id": "PROD0026",
+    "quantity": 2,
+    "order_date": "2026-08-10",
+    "order_status": "PLACED",
+    "total_amount": 1972.7
+  },
+  {
+    "order_id": "ORD00028",
+    "customer_id": "CUST0066",
+    "product_id": "PROD0022",
+    "quantity": 5,
+    "order_date": "2026-02-13",
+    "order_status": "PLACED",
+    "total_amount": 4222.3
+  },
+  {
+    "order_id": "ORD00029",
+    "customer_id": "CUST0097",
+    "product_id": "PROD0008",
+    "quantity": 3,
+    "order_date": "2026-09-24",
+    "order_status": "DELIVERED",
+    "total_amount": 9700.17
+  },
+  {
+    "order_id": "ORD00030",
+    "customer_id": "CUST0019",
+    "product_id": "PROD0001",
+    "quantity": 1,
+    "order_date": "2026-05-26",
+    "order_status": "CANCELLED",
+    "total_amount": 2605.62
+  },
+  {
+    "order_id": "ORD00031",
+    "customer_id": "CUST0079",
+    "product_id": "PROD0028",
+    "quantity": 1,
+    "order_date": "2026-12-04",
+    "order_status": "DELIVERED",
+    "total_amount": 1217.97
+  },
+  {
+    "order_id": "ORD00032",
+    "customer_id": "CUST0081",
+    "product_id": "PROD0019",
+    "quantity": 2,
+    "order_date": "2026-12-14",
+    "order_status": "DELIVERED",
+    "total_amount": 1609.94
+  },
+  {
+    "order_id": "ORD00033",
+    "customer_id": "CUST0032",
+    "product_id": "PROD0005",
+    "quantity": 1,
+    "order_date": "2026-12-26",
+    "order_status": "DELIVERED",
+    "total_amount": 8375.34
+  },
+  {
+    "order_id": "ORD00034",
+    "customer_id": "CUST0099",
+    "product_id": "PROD0029",
+    "quantity": 1,
+    "order_date": "2026-10-28",
+    "order_status": "DELIVERED",
+    "total_amount": 454.03
+  },
+  {
+    "order_id": "ORD00035",
+    "customer_id": "CUST0023",
+    "product_id": "PROD0026",
+    "quantity": 5,
+    "order_date": "2026-11-10",
+    "order_status": "PLACED",
+    "total_amount": 4931.75
+  },
+  {
+    "order_id": "ORD00036",
+    "customer_id": "CUST0032",
+    "product_id": "PROD0030",
+    "quantity": 1,
+    "order_date": "2026-05-16",
+    "order_status": "PLACED",
+    "total_amount": 840.34
+  },
+  {
+    "order_id": "ORD00037",
+    "customer_id": "CUST0060",
+    "product_id": "PROD0022",
+    "quantity": 5,
+    "order_date": "2026-10-31",
+    "order_status": "DELIVERED",
+    "total_amount": 4222.3
+  },
+  {
+    "order_id": "ORD00038",
+    "customer_id": "CUST0097",
+    "product_id": "PROD0029",
+    "quantity": 4,
+    "order_date": "2026-12-05",
+    "order_status": "DELIVERED",
+    "total_amount": 1816.12
+  },
+  {
+    "order_id": "ORD00039",
+    "customer_id": "CUST0071",
+    "product_id": "PROD0015",
+    "quantity": 2,
+    "order_date": "2026-11-02",
+    "order_status": "DELIVERED",
+    "total_amount": 9033.86
+  },
+  {
+    "order_id": "ORD00040",
+    "customer_id": "CUST0058",
+    "product_id": "PROD0009",
+    "quantity": 2,
+    "order_date": "2026-12-13",
+    "order_status": "SHIPPED",
+    "total_amount": 5992.92
+  },
+  {
+    "order_id": "ORD00041",
+    "customer_id": "CUST0100",
+    "product_id": "PROD0017",
+    "quantity": 4,
+    "order_date": "2026-12-25",
+    "order_status": "SHIPPED",
+    "total_amount": 24010.84
+  },
+  {
+    "order_id": "ORD00042",
+    "customer_id": "CUST0057",
+    "product_id": "PROD0003",
+    "quantity": 3,
+    "order_date": "2026-08-20",
+    "order_status": "SHIPPED",
+    "total_amount": 13683.84
+  },
+  {
+    "order_id": "ORD00043",
+    "customer_id": "CUST0041",
+    "product_id": "PROD0029",
+    "quantity": 5,
+    "order_date": "2025-10-22",
+    "order_status": "PLACED",
+    "total_amount": 2270.15
+  },
+  {
+    "order_id": "ORD00044",
+    "customer_id": "CUST0030",
+    "product_id": "PROD0013",
+    "quantity": 2,
+    "order_date": "2026-12-14",
+    "order_status": "SHIPPED",
+    "total_amount": 3935.16
+  },
+  {
+    "order_id": "ORD00045",
+    "customer_id": "CUST0054",
+    "product_id": "PROD0014",
+    "quantity": 3,
+    "order_date": "2026-09-24",
+    "order_status": "DELIVERED",
+    "total_amount": 10640.49
+  },
+  {
+    "order_id": "ORD00046",
+    "customer_id": "CUST0008",
+    "product_id": "PROD0007",
+    "quantity": 4,
+    "order_date": "2026-10-17",
+    "order_status": "CANCELLED",
+    "total_amount": 5150.44
+  },
+  {
+    "order_id": "ORD00047",
+    "customer_id": "CUST0075",
+    "product_id": "PROD0023",
+    "quantity": 1,
+    "order_date": "2026-10-10",
+    "order_status": "SHIPPED",
+    "total_amount": 737.37
+  },
+  {
+    "order_id": "ORD00048",
+    "customer_id": "CUST0001",
+    "product_id": "PROD0012",
+    "quantity": 3,
+    "order_date": "2026-12-01",
+    "order_status": "DELIVERED",
+    "total_amount": 6528.48
+  },
+  {
+    "order_id": "ORD00049",
+    "customer_id": "CUST0054",
+    "product_id": "PROD0018",
+    "quantity": 5,
+    "order_date": "2026-11-29",
+    "order_status": "DELIVERED",
+    "total_amount": 59890.05
+  },
+  {
+    "order_id": "ORD00050",
+    "customer_id": "CUST0029",
+    "product_id": "PROD0016",
+    "quantity": 2,
+    "order_date": "2026-05-07",
+    "order_status": "DELIVERED",
+    "total_amount": 3015.74
+  },
+  {
+    "order_id": "ORD00051",
+    "customer_id": "CUST0004",
+    "product_id": "PROD0013",
+    "quantity": 3,
+    "order_date": "2026-05-15",
+    "order_status": "DELIVERED",
+    "total_amount": 5902.74
+  },
+  {
+    "order_id": "ORD00052",
+    "customer_id": "CUST0060",
+    "product_id": "PROD0030",
+    "quantity": 2,
+    "order_date": "2026-11-16",
+    "order_status": "DELIVERED",
+    "total_amount": 1680.68
+  },
+  {
+    "order_id": "ORD00053",
+    "customer_id": "CUST0051",
+    "product_id": "PROD0019",
+    "quantity": 5,
+    "order_date": "2025-05-18",
+    "order_status": "PLACED",
+    "total_amount": 4024.85
+  },
+  {
+    "order_id": "ORD00054",
+    "customer_id": "CUST0055",
+    "product_id": "PROD0005",
+    "quantity": 4,
+    "order_date": "2025-11-07",
+    "order_status": "PLACED",
+    "total_amount": 33501.36
+  },
+  {
+    "order_id": "ORD00055",
+    "customer_id": "CUST0049",
+    "product_id": "PROD0011",
+    "quantity": 2,
+    "order_date": "2026-10-18",
+    "order_status": "SHIPPED",
+    "total_amount": 4087.06
+  },
+  {
+    "order_id": "ORD00056",
+    "customer_id": "CUST0098",
+    "product_id": "PROD0029",
+    "quantity": 4,
+    "order_date": "2026-05-05",
+    "order_status": "DELIVERED",
+    "total_amount": 1816.12
+  },
+  {
+    "order_id": "ORD00057",
+    "customer_id": "CUST0054",
+    "product_id": "PROD0009",
+    "quantity": 1,
+    "order_date": "2026-09-06",
+    "order_status": "PLACED",
+    "total_amount": 2996.46
+  },
+  {
+    "order_id": "ORD00058",
+    "customer_id": "CUST0070",
+    "product_id": "PROD0002",
+    "quantity": 3,
+    "order_date": "2026-10-06",
+    "order_status": "DELIVERED",
+    "total_amount": 55454.61
+  },
+  {
+    "order_id": "ORD00059",
+    "customer_id": "CUST0100",
+    "product_id": "PROD0021",
+    "quantity": 1,
+    "order_date": "2026-11-16",
+    "order_status": "CANCELLED",
+    "total_amount": 893.75
+  },
+  {
+    "order_id": "ORD00060",
+    "customer_id": "CUST0026",
+    "product_id": "PROD0027",
+    "quantity": 1,
+    "order_date": "2026-06-23",
+    "order_status": "PLACED",
+    "total_amount": 765.85
+  },
+  {
+    "order_id": "ORD00061",
+    "customer_id": "CUST0017",
+    "product_id": "PROD0016",
+    "quantity": 1,
+    "order_date": "2026-09-12",
+    "order_status": "CANCELLED",
+    "total_amount": 1507.87
+  },
+  {
+    "order_id": "ORD00062",
+    "customer_id": "CUST0060",
+    "product_id": "PROD0023",
+    "quantity": 3,
+    "order_date": "2026-12-23",
+    "order_status": "SHIPPED",
+    "total_amount": 2212.11
+  },
+  {
+    "order_id": "ORD00063",
+    "customer_id": "CUST0078",
+    "product_id": "PROD0020",
+    "quantity": 1,
+    "order_date": "2026-05-27",
+    "order_status": "CANCELLED",
+    "total_amount": 958.52
+  },
+  {
+    "order_id": "ORD00064",
+    "customer_id": "CUST0014",
+    "product_id": "PROD0019",
+    "quantity": 1,
+    "order_date": "2026-09-18",
+    "order_status": "DELIVERED",
+    "total_amount": 804.97
+  },
+  {
+    "order_id": "ORD00065",
+    "customer_id": "CUST0049",
+    "product_id": "PROD0013",
+    "quantity": 2,
+    "order_date": "2026-07-13",
+    "order_status": "DELIVERED",
+    "total_amount": 3935.16
+  },
+  {
+    "order_id": "ORD00066",
+    "customer_id": "CUST0081",
+    "product_id": "PROD0008",
+    "quantity": 1,
+    "order_date": "2026-12-03",
+    "order_status": "DELIVERED",
+    "total_amount": 3233.39
+  },
+  {
+    "order_id": "ORD00067",
+    "customer_id": "CUST0077",
+    "product_id": "PROD0026",
+    "quantity": 1,
+    "order_date": "2025-08-21",
+    "order_status": "SHIPPED",
+    "total_amount": 986.35
+  },
+  {
+    "order_id": "ORD00068",
+    "customer_id": "CUST0055",
+    "product_id": "PROD0022",
+    "quantity": 3,
+    "order_date": "2025-07-14",
+    "order_status": "DELIVERED",
+    "total_amount": 2533.38
+  },
+  {
+    "order_id": "ORD00069",
+    "customer_id": "CUST0044",
+    "product_id": "PROD0001",
+    "quantity": 4,
+    "order_date": "2026-10-21",
+    "order_status": "PLACED",
+    "total_amount": 10422.48
+  },
+  {
+    "order_id": "ORD00070",
+    "customer_id": "CUST0047",
+    "product_id": "PROD0021",
+    "quantity": 4,
+    "order_date": "2026-12-11",
+    "order_status": "PLACED",
+    "total_amount": 3575.0
+  },
+  {
+    "order_id": "ORD00071",
+    "customer_id": "CUST0023",
+    "product_id": "PROD0024",
+    "quantity": 5,
+    "order_date": "2026-12-04",
+    "order_status": "SHIPPED",
+    "total_amount": 4402.95
+  },
+  {
+    "order_id": "ORD00072",
+    "customer_id": "CUST0069",
+    "product_id": "PROD0025",
+    "quantity": 4,
+    "order_date": "2026-10-30",
+    "order_status": "DELIVERED",
+    "total_amount": 7362.84
+  },
+  {
+    "order_id": "ORD00073",
+    "customer_id": "CUST0094",
+    "product_id": "PROD0019",
+    "quantity": 3,
+    "order_date": "2026-07-29",
+    "order_status": "DELIVERED",
+    "total_amount": 2414.91
+  },
+  {
+    "order_id": "ORD00074",
+    "customer_id": "CUST0012",
+    "product_id": "PROD0009",
+    "quantity": 4,
+    "order_date": "2026-05-25",
+    "order_status": "DELIVERED",
+    "total_amount": 11985.84
+  },
+  {
+    "order_id": "ORD00075",
+    "customer_id": "CUST0073",
+    "product_id": "PROD0020",
+    "quantity": 4,
+    "order_date": "2026-06-15",
+    "order_status": "PLACED",
+    "total_amount": 3834.08
+  },
+  {
+    "order_id": "ORD00076",
+    "customer_id": "CUST0042",
+    "product_id": "PROD0006",
+    "quantity": 4,
+    "order_date": "2026-12-09",
+    "order_status": "SHIPPED",
+    "total_amount": 6705.44
+  },
+  {
+    "order_id": "ORD00077",
+    "customer_id": "CUST0034",
+    "product_id": "PROD0011",
+    "quantity": 3,
+    "order_date": "2026-07-30",
+    "order_status": "DELIVERED",
+    "total_amount": 6130.59
+  },
+  {
+    "order_id": "ORD00078",
+    "customer_id": "CUST0067",
+    "product_id": "PROD0007",
+    "quantity": 1,
+    "order_date": "2025-11-12",
+    "order_status": "DELIVERED",
+    "total_amount": 1287.61
+  },
+  {
+    "order_id": "ORD00079",
+    "customer_id": "CUST0063",
+    "product_id": "PROD0018",
+    "quantity": 2,
+    "order_date": "2026-11-16",
+    "order_status": "DELIVERED",
+    "total_amount": 23956.02
+  },
+  {
+    "order_id": "ORD00080",
+    "customer_id": "CUST0063",
+    "product_id": "PROD0015",
+    "quantity": 1,
+    "order_date": "2026-08-10",
+    "order_status": "SHIPPED",
+    "total_amount": 4516.93
+  },
+  {
+    "order_id": "ORD00081",
+    "customer_id": "CUST0052",
+    "product_id": "PROD0023",
+    "quantity": 2,
+    "order_date": "2026-02-02",
+    "order_status": "DELIVERED",
+    "total_amount": 1474.74
+  },
+  {
+    "order_id": "ORD00082",
+    "customer_id": "CUST0048",
+    "product_id": "PROD0016",
+    "quantity": 5,
+    "order_date": "2026-10-12",
+    "order_status": "SHIPPED",
+    "total_amount": 7539.35
+  },
+  {
+    "order_id": "ORD00083",
+    "customer_id": "CUST0096",
+    "product_id": "PROD0018",
+    "quantity": 3,
+    "order_date": "2026-03-16",
+    "order_status": "DELIVERED",
+    "total_amount": 35934.03
+  },
+  {
+    "order_id": "ORD00084",
+    "customer_id": "CUST0035",
+    "product_id": "PROD0010",
+    "quantity": 3,
+    "order_date": "2025-12-05",
+    "order_status": "PLACED",
+    "total_amount": 7849.11
+  },
+  {
+    "order_id": "ORD00085",
+    "customer_id": "CUST0025",
+    "product_id": "PROD0011",
+    "quantity": 1,
+    "order_date": "2026-10-21",
+    "order_status": "CANCELLED",
+    "total_amount": 2043.53
+  },
+  {
+    "order_id": "ORD00086",
+    "customer_id": "CUST0089",
+    "product_id": "PROD0006",
+    "quantity": 2,
+    "order_date": "2025-10-04",
+    "order_status": "DELIVERED",
+    "total_amount": 3352.72
+  },
+  {
+    "order_id": "ORD00087",
+    "customer_id": "CUST0036",
+    "product_id": "PROD0024",
+    "quantity": 5,
+    "order_date": "2026-11-27",
+    "order_status": "DELIVERED",
+    "total_amount": 4402.95
+  },
+  {
+    "order_id": "ORD00088",
+    "customer_id": "CUST0037",
+    "product_id": "PROD0004",
+    "quantity": 2,
+    "order_date": "2026-02-16",
+    "order_status": "SHIPPED",
+    "total_amount": 19966.78
+  },
+  {
+    "order_id": "ORD00089",
+    "customer_id": "CUST0023",
+    "product_id": "PROD0010",
+    "quantity": 1,
+    "order_date": "2026-12-11",
+    "order_status": "DELIVERED",
+    "total_amount": 2616.37
+  },
+  {
+    "order_id": "ORD00090",
+    "customer_id": "CUST0036",
+    "product_id": "PROD0002",
+    "quantity": 1,
+    "order_date": "2026-10-05",
+    "order_status": "SHIPPED",
+    "total_amount": 18484.87
+  },
+  {
+    "order_id": "ORD00091",
+    "customer_id": "CUST0017",
+    "product_id": "PROD0021",
+    "quantity": 4,
+    "order_date": "2025-05-28",
+    "order_status": "DELIVERED",
+    "total_amount": 3575.0
+  },
+  {
+    "order_id": "ORD00092",
+    "customer_id": "CUST0074",
+    "product_id": "PROD0010",
+    "quantity": 4,
+    "order_date": "2026-08-20",
+    "order_status": "DELIVERED",
+    "total_amount": 10465.48
+  },
+  {
+    "order_id": "ORD00093",
+    "customer_id": "CUST0024",
+    "product_id": "PROD0002",
+    "quantity": 3,
+    "order_date": "2026-11-19",
+    "order_status": "DELIVERED",
+    "total_amount": 55454.61
+  },
+  {
+    "order_id": "ORD00094",
+    "customer_id": "CUST0009",
+    "product_id": "PROD0013",
+    "quantity": 4,
+    "order_date": "2025-08-23",
+    "order_status": "DELIVERED",
+    "total_amount": 7870.32
+  },
+  {
+    "order_id": "ORD00095",
+    "customer_id": "CUST0088",
+    "product_id": "PROD0002",
+    "quantity": 2,
+    "order_date": "2025-12-09",
+    "order_status": "DELIVERED",
+    "total_amount": 36969.74
+  },
+  {
+    "order_id": "ORD00096",
+    "customer_id": "CUST0039",
+    "product_id": "PROD0003",
+    "quantity": 2,
+    "order_date": "2025-07-02",
+    "order_status": "DELIVERED",
+    "total_amount": 9122.56
+  },
+  {
+    "order_id": "ORD00097",
+    "customer_id": "CUST0054",
+    "product_id": "PROD0020",
+    "quantity": 5,
+    "order_date": "2026-11-27",
+    "order_status": "DELIVERED",
+    "total_amount": 4792.6
+  },
+  {
+    "order_id": "ORD00098",
+    "customer_id": "CUST0100",
+    "product_id": "PROD0017",
+    "quantity": 4,
+    "order_date": "2026-12-13",
+    "order_status": "CANCELLED",
+    "total_amount": 24010.84
+  },
+  {
+    "order_id": "ORD00099",
+    "customer_id": "CUST0039",
+    "product_id": "PROD0028",
+    "quantity": 5,
+    "order_date": "2026-05-16",
+    "order_status": "SHIPPED",
+    "total_amount": 6089.85
+  },
+  {
+    "order_id": "ORD00100",
+    "customer_id": "CUST0080",
+    "product_id": "PROD0002",
+    "quantity": 5,
+    "order_date": "2026-05-15",
+    "order_status": "CANCELLED",
+    "total_amount": 92424.35
+  },
+  {
+    "order_id": "ORD00101",
+    "customer_id": "CUST0027",
+    "product_id": "PROD0021",
+    "quantity": 2,
+    "order_date": "2026-01-01",
+    "order_status": "DELIVERED",
+    "total_amount": 1787.5
+  },
+  {
+    "order_id": "ORD00102",
+    "customer_id": "CUST0021",
+    "product_id": "PROD0008",
+    "quantity": 2,
+    "order_date": "2026-10-20",
+    "order_status": "PLACED",
+    "total_amount": 6466.78
+  },
+  {
+    "order_id": "ORD00103",
+    "customer_id": "CUST0001",
+    "product_id": "PROD0014",
+    "quantity": 4,
+    "order_date": "2026-12-28",
+    "order_status": "DELIVERED",
+    "total_amount": 14187.32
+  },
+  {
+    "order_id": "ORD00104",
+    "customer_id": "CUST0005",
+    "product_id": "PROD0008",
+    "quantity": 3,
+    "order_date": "2025-11-12",
+    "order_status": "DELIVERED",
+    "total_amount": 9700.17
+  },
+  {
+    "order_id": "ORD00105",
+    "customer_id": "CUST0059",
+    "product_id": "PROD0003",
+    "quantity": 2,
+    "order_date": "2026-06-24",
+    "order_status": "DELIVERED",
+    "total_amount": 9122.56
+  },
+  {
+    "order_id": "ORD00106",
+    "customer_id": "CUST0081",
+    "product_id": "PROD0019",
+    "quantity": 2,
+    "order_date": "2026-12-19",
+    "order_status": "PLACED",
+    "total_amount": 1609.94
+  },
+  {
+    "order_id": "ORD00107",
+    "customer_id": "CUST0029",
+    "product_id": "PROD0021",
+    "quantity": 2,
+    "order_date": "2026-04-30",
+    "order_status": "DELIVERED",
+    "total_amount": 1787.5
+  },
+  {
+    "order_id": "ORD00108",
+    "customer_id": "CUST0010",
+    "product_id": "PROD0002",
+    "quantity": 2,
+    "order_date": "2026-11-17",
+    "order_status": "SHIPPED",
+    "total_amount": 36969.74
+  },
+  {
+    "order_id": "ORD00109",
+    "customer_id": "CUST0096",
+    "product_id": "PROD0027",
+    "quantity": 5,
+    "order_date": "2026-01-10",
+    "order_status": "DELIVERED",
+    "total_amount": 3829.25
+  },
+  {
+    "order_id": "ORD00110",
+    "customer_id": "CUST0060",
+    "product_id": "PROD0023",
+    "quantity": 3,
+    "order_date": "2026-12-06",
+    "order_status": "DELIVERED",
+    "total_amount": 2212.11
+  },
+  {
+    "order_id": "ORD00111",
+    "customer_id": "CUST0035",
+    "product_id": "PROD0017",
+    "quantity": 5,
+    "order_date": "2026-04-18",
+    "order_status": "DELIVERED",
+    "total_amount": 30013.55
+  },
+  {
+    "order_id": "ORD00112",
+    "customer_id": "CUST0077",
+    "product_id": "PROD0002",
+    "quantity": 4,
+    "order_date": "2026-06-05",
+    "order_status": "DELIVERED",
+    "total_amount": 73939.48
+  },
+  {
+    "order_id": "ORD00113",
+    "customer_id": "CUST0004",
+    "product_id": "PROD0003",
+    "quantity": 2,
+    "order_date": "2026-11-06",
+    "order_status": "DELIVERED",
+    "total_amount": 9122.56
+  },
+  {
+    "order_id": "ORD00114",
+    "customer_id": "CUST0003",
+    "product_id": "PROD0025",
+    "quantity": 3,
+    "order_date": "2025-06-29",
+    "order_status": "DELIVERED",
+    "total_amount": 5522.13
+  },
+  {
+    "order_id": "ORD00115",
+    "customer_id": "CUST0023",
+    "product_id": "PROD0016",
+    "quantity": 5,
+    "order_date": "2026-12-04",
+    "order_status": "DELIVERED",
+    "total_amount": 7539.35
+  },
+  {
+    "order_id": "ORD00116",
+    "customer_id": "CUST0036",
+    "product_id": "PROD0006",
+    "quantity": 5,
+    "order_date": "2026-09-05",
+    "order_status": "DELIVERED",
+    "total_amount": 8381.8
+  },
+  {
+    "order_id": "ORD00117",
+    "customer_id": "CUST0063",
+    "product_id": "PROD0003",
+    "quantity": 4,
+    "order_date": "2026-10-15",
+    "order_status": "DELIVERED",
+    "total_amount": 18245.12
+  },
+  {
+    "order_id": "ORD00118",
+    "customer_id": "CUST0042",
+    "product_id": "PROD0022",
+    "quantity": 1,
+    "order_date": "2026-12-06",
+    "order_status": "SHIPPED",
+    "total_amount": 844.46
+  },
+  {
+    "order_id": "ORD00119",
+    "customer_id": "CUST0089",
+    "product_id": "PROD0016",
+    "quantity": 3,
+    "order_date": "2026-04-11",
+    "order_status": "DELIVERED",
+    "total_amount": 4523.61
+  },
+  {
+    "order_id": "ORD00120",
+    "customer_id": "CUST0071",
+    "product_id": "PROD0002",
+    "quantity": 4,
+    "order_date": "2026-05-18",
+    "order_status": "SHIPPED",
+    "total_amount": 73939.48
+  },
+  {
+    "order_id": "ORD00121",
+    "customer_id": "CUST0042",
+    "product_id": "PROD0004",
+    "quantity": 4,
+    "order_date": "2026-12-28",
+    "order_status": "DELIVERED",
+    "total_amount": 39933.56
+  },
+  {
+    "order_id": "ORD00122",
+    "customer_id": "CUST0001",
+    "product_id": "PROD0022",
+    "quantity": 5,
+    "order_date": "2026-12-11",
+    "order_status": "DELIVERED",
+    "total_amount": 4222.3
+  },
+  {
+    "order_id": "ORD00123",
+    "customer_id": "CUST0025",
+    "product_id": "PROD0017",
+    "quantity": 3,
+    "order_date": "2026-12-04",
+    "order_status": "DELIVERED",
+    "total_amount": 18008.13
+  },
+  {
+    "order_id": "ORD00124",
+    "customer_id": "CUST0081",
+    "product_id": "PROD0015",
+    "quantity": 1,
+    "order_date": "2026-11-21",
+    "order_status": "SHIPPED",
+    "total_amount": 4516.93
+  },
+  {
+    "order_id": "ORD00125",
+    "customer_id": "CUST0017",
+    "product_id": "PROD0030",
+    "quantity": 3,
+    "order_date": "2026-05-06",
+    "order_status": "CANCELLED",
+    "total_amount": 2521.02
+  },
+  {
+    "order_id": "ORD00126",
+    "customer_id": "CUST0063",
+    "product_id": "PROD0004",
+    "quantity": 1,
+    "order_date": "2026-12-26",
+    "order_status": "DELIVERED",
+    "total_amount": 9983.39
+  },
+  {
+    "order_id": "ORD00127",
+    "customer_id": "CUST0031",
+    "product_id": "PROD0023",
+    "quantity": 2,
+    "order_date": "2026-11-25",
+    "order_status": "DELIVERED",
+    "total_amount": 1474.74
+  },
+  {
+    "order_id": "ORD00128",
+    "customer_id": "CUST0071",
+    "product_id": "PROD0014",
+    "quantity": 1,
+    "order_date": "2026-06-22",
+    "order_status": "CANCELLED",
+    "total_amount": 3546.83
+  },
+  {
+    "order_id": "ORD00129",
+    "customer_id": "CUST0015",
+    "product_id": "PROD0015",
+    "quantity": 1,
+    "order_date": "2025-08-22",
+    "order_status": "DELIVERED",
+    "total_amount": 4516.93
+  },
+  {
+    "order_id": "ORD00130",
+    "customer_id": "CUST0092",
+    "product_id": "PROD0010",
+    "quantity": 5,
+    "order_date": "2026-11-28",
+    "order_status": "SHIPPED",
+    "total_amount": 13081.85
+  },
+  {
+    "order_id": "ORD00131",
+    "customer_id": "CUST0062",
+    "product_id": "PROD0016",
+    "quantity": 2,
+    "order_date": "2026-07-30",
+    "order_status": "DELIVERED",
+    "total_amount": 3015.74
+  },
+  {
+    "order_id": "ORD00132",
+    "customer_id": "CUST0050",
+    "product_id": "PROD0007",
+    "quantity": 5,
+    "order_date": "2026-08-11",
+    "order_status": "DELIVERED",
+    "total_amount": 6438.05
+  },
+  {
+    "order_id": "ORD00133",
+    "customer_id": "CUST0018",
+    "product_id": "PROD0028",
+    "quantity": 1,
+    "order_date": "2025-12-26",
+    "order_status": "DELIVERED",
+    "total_amount": 1217.97
+  },
+  {
+    "order_id": "ORD00134",
+    "customer_id": "CUST0054",
+    "product_id": "PROD0011",
+    "quantity": 5,
+    "order_date": "2026-07-16",
+    "order_status": "DELIVERED",
+    "total_amount": 10217.65
+  },
+  {
+    "order_id": "ORD00135",
+    "customer_id": "CUST0037",
+    "product_id": "PROD0024",
+    "quantity": 3,
+    "order_date": "2026-12-11",
+    "order_status": "DELIVERED",
+    "total_amount": 2641.77
+  },
+  {
+    "order_id": "ORD00136",
+    "customer_id": "CUST0085",
+    "product_id": "PROD0016",
+    "quantity": 2,
+    "order_date": "2026-09-05",
+    "order_status": "DELIVERED",
+    "total_amount": 3015.74
+  },
+  {
+    "order_id": "ORD00137",
+    "customer_id": "CUST0045",
+    "product_id": "PROD0011",
+    "quantity": 5,
+    "order_date": "2026-10-18",
+    "order_status": "DELIVERED",
+    "total_amount": 10217.65
+  },
+  {
+    "order_id": "ORD00138",
+    "customer_id": "CUST0059",
+    "product_id": "PROD0030",
+    "quantity": 3,
+    "order_date": "2026-05-16",
+    "order_status": "CANCELLED",
+    "total_amount": 2521.02
+  },
+  {
+    "order_id": "ORD00139",
+    "customer_id": "CUST0031",
+    "product_id": "PROD0019",
+    "quantity": 4,
+    "order_date": "2026-11-15",
+    "order_status": "DELIVERED",
+    "total_amount": 3219.88
+  },
+  {
+    "order_id": "ORD00140",
+    "customer_id": "CUST0053",
+    "product_id": "PROD0002",
+    "quantity": 3,
+    "order_date": "2026-11-29",
+    "order_status": "DELIVERED",
+    "total_amount": 55454.61
+  },
+  {
+    "order_id": "ORD00141",
+    "customer_id": "CUST0049",
+    "product_id": "PROD0013",
+    "quantity": 2,
+    "order_date": "2026-10-28",
+    "order_status": "CANCELLED",
+    "total_amount": 3935.16
+  },
+  {
+    "order_id": "ORD00142",
+    "customer_id": "CUST0017",
+    "product_id": "PROD0017",
+    "quantity": 5,
+    "order_date": "2026-01-17",
+    "order_status": "DELIVERED",
+    "total_amount": 30013.55
+  },
+  {
+    "order_id": "ORD00143",
+    "customer_id": "CUST0057",
+    "product_id": "PROD0004",
+    "quantity": 5,
+    "order_date": "2026-10-15",
+    "order_status": "PLACED",
+    "total_amount": 49916.95
+  },
+  {
+    "order_id": "ORD00144",
+    "customer_id": "CUST0019",
+    "product_id": "PROD0014",
+    "quantity": 2,
+    "order_date": "2026-02-28",
+    "order_status": "DELIVERED",
+    "total_amount": 7093.66
+  },
+  {
+    "order_id": "ORD00145",
+    "customer_id": "CUST0034",
+    "product_id": "PROD0011",
+    "quantity": 5,
+    "order_date": "2026-09-30",
+    "order_status": "DELIVERED",
+    "total_amount": 10217.65
+  },
+  {
+    "order_id": "ORD00146",
+    "customer_id": "CUST0043",
+    "product_id": "PROD0028",
+    "quantity": 5,
+    "order_date": "2026-05-15",
+    "order_status": "CANCELLED",
+    "total_amount": 6089.85
+  },
+  {
+    "order_id": "ORD00147",
+    "customer_id": "CUST0081",
+    "product_id": "PROD0023",
+    "quantity": 4,
+    "order_date": "2026-10-30",
+    "order_status": "DELIVERED",
+    "total_amount": 2949.48
+  },
+  {
+    "order_id": "ORD00148",
+    "customer_id": "CUST0031",
+    "product_id": "PROD0021",
+    "quantity": 3,
+    "order_date": "2026-11-15",
+    "order_status": "DELIVERED",
+    "total_amount": 2681.25
+  },
+  {
+    "order_id": "ORD00149",
+    "customer_id": "CUST0056",
+    "product_id": "PROD0004",
+    "quantity": 1,
+    "order_date": "2026-11-03",
+    "order_status": "PLACED",
+    "total_amount": 9983.39
+  },
+  {
+    "order_id": "ORD00150",
+    "customer_id": "CUST0039",
+    "product_id": "PROD0029",
+    "quantity": 1,
+    "order_date": "2025-04-19",
+    "order_status": "SHIPPED",
+    "total_amount": 454.03
+  },
+  {
+    "order_id": "ORD00151",
+    "customer_id": "CUST0008",
+    "product_id": "PROD0010",
+    "quantity": 3,
+    "order_date": "2026-10-09",
+    "order_status": "DELIVERED",
+    "total_amount": 7849.11
+  },
+  {
+    "order_id": "ORD00152",
+    "customer_id": "CUST0032",
+    "product_id": "PROD0017",
+    "quantity": 4,
+    "order_date": "2026-07-11",
+    "order_status": "DELIVERED",
+    "total_amount": 24010.84
+  },
+  {
+    "order_id": "ORD00153",
+    "customer_id": "CUST0024",
+    "product_id": "PROD0006",
+    "quantity": 2,
+    "order_date": "2025-10-14",
+    "order_status": "DELIVERED",
+    "total_amount": 3352.72
+  },
+  {
+    "order_id": "ORD00154",
+    "customer_id": "CUST0049",
+    "product_id": "PROD0020",
+    "quantity": 2,
+    "order_date": "2026-10-29",
+    "order_status": "CANCELLED",
+    "total_amount": 1917.04
+  },
+  {
+    "order_id": "ORD00155",
+    "customer_id": "CUST0019",
+    "product_id": "PROD0008",
+    "quantity": 4,
+    "order_date": "2026-12-13",
+    "order_status": "SHIPPED",
+    "total_amount": 12933.56
+  },
+  {
+    "order_id": "ORD00156",
+    "customer_id": "CUST0033",
+    "product_id": "PROD0022",
+    "quantity": 1,
+    "order_date": "2026-11-21",
+    "order_status": "CANCELLED",
+    "total_amount": 844.46
+  },
+  {
+    "order_id": "ORD00157",
+    "customer_id": "CUST0087",
+    "product_id": "PROD0018",
+    "quantity": 2,
+    "order_date": "2026-04-12",
+    "order_status": "DELIVERED",
+    "total_amount": 23956.02
+  },
+  {
+    "order_id": "ORD00158",
+    "customer_id": "CUST0045",
+    "product_id": "PROD0019",
+    "quantity": 3,
+    "order_date": "2026-08-16",
+    "order_status": "CANCELLED",
+    "total_amount": 2414.91
+  },
+  {
+    "order_id": "ORD00159",
+    "customer_id": "CUST0089",
+    "product_id": "PROD0009",
+    "quantity": 4,
+    "order_date": "2025-12-31",
+    "order_status": "PLACED",
+    "total_amount": 11985.84
+  },
+  {
+    "order_id": "ORD00160",
+    "customer_id": "CUST0050",
+    "product_id": "PROD0028",
+    "quantity": 4,
+    "order_date": "2026-01-17",
+    "order_status": "SHIPPED",
+    "total_amount": 4871.88
+  },
+  {
+    "order_id": "ORD00161",
+    "customer_id": "CUST0074",
+    "product_id": "PROD0012",
+    "quantity": 5,
+    "order_date": "2026-07-04",
+    "order_status": "CANCELLED",
+    "total_amount": 10880.8
+  },
+  {
+    "order_id": "ORD00162",
+    "customer_id": "CUST0038",
+    "product_id": "PROD0001",
+    "quantity": 4,
+    "order_date": "2026-12-11",
+    "order_status": "PLACED",
+    "total_amount": 10422.48
+  },
+  {
+    "order_id": "ORD00163",
+    "customer_id": "CUST0088",
+    "product_id": "PROD0025",
+    "quantity": 1,
+    "order_date": "2026-11-30",
+    "order_status": "DELIVERED",
+    "total_amount": 1840.71
+  },
+  {
+    "order_id": "ORD00164",
+    "customer_id": "CUST0037",
+    "product_id": "PROD0025",
+    "quantity": 2,
+    "order_date": "2026-04-14",
+    "order_status": "SHIPPED",
+    "total_amount": 3681.42
+  },
+  {
+    "order_id": "ORD00165",
+    "customer_id": "CUST0025",
+    "product_id": "PROD0020",
+    "quantity": 3,
+    "order_date": "2026-12-23",
+    "order_status": "DELIVERED",
+    "total_amount": 2875.56
+  },
+  {
+    "order_id": "ORD00166",
+    "customer_id": "CUST0018",
+    "product_id": "PROD0021",
+    "quantity": 1,
+    "order_date": "2026-12-21",
+    "order_status": "DELIVERED",
+    "total_amount": 893.75
+  },
+  {
+    "order_id": "ORD00167",
+    "customer_id": "CUST0040",
+    "product_id": "PROD0026",
+    "quantity": 4,
+    "order_date": "2026-09-03",
+    "order_status": "DELIVERED",
+    "total_amount": 3945.4
+  },
+  {
+    "order_id": "ORD00168",
+    "customer_id": "CUST0094",
+    "product_id": "PROD0005",
+    "quantity": 1,
+    "order_date": "2026-07-15",
+    "order_status": "SHIPPED",
+    "total_amount": 8375.34
+  },
+  {
+    "order_id": "ORD00169",
+    "customer_id": "CUST0054",
+    "product_id": "PROD0006",
+    "quantity": 2,
+    "order_date": "2026-06-11",
+    "order_status": "DELIVERED",
+    "total_amount": 3352.72
+  },
+  {
+    "order_id": "ORD00170",
+    "customer_id": "CUST0047",
+    "product_id": "PROD0017",
+    "quantity": 5,
+    "order_date": "2026-10-16",
+    "order_status": "DELIVERED",
+    "total_amount": 30013.55
+  },
+  {
+    "order_id": "ORD00171",
+    "customer_id": "CUST0033",
+    "product_id": "PROD0030",
+    "quantity": 4,
+    "order_date": "2026-10-08",
+    "order_status": "DELIVERED",
+    "total_amount": 3361.36
+  },
+  {
+    "order_id": "ORD00172",
+    "customer_id": "CUST0044",
+    "product_id": "PROD0026",
+    "quantity": 1,
+    "order_date": "2026-09-29",
+    "order_status": "CANCELLED",
+    "total_amount": 986.35
+  },
+  {
+    "order_id": "ORD00173",
+    "customer_id": "CUST0019",
+    "product_id": "PROD0025",
+    "quantity": 2,
+    "order_date": "2026-08-12",
+    "order_status": "CANCELLED",
+    "total_amount": 3681.42
+  },
+  {
+    "order_id": "ORD00174",
+    "customer_id": "CUST0072",
+    "product_id": "PROD0012",
+    "quantity": 1,
+    "order_date": "2026-05-12",
+    "order_status": "PLACED",
+    "total_amount": 2176.16
+  },
+  {
+    "order_id": "ORD00175",
+    "customer_id": "CUST0069",
+    "product_id": "PROD0004",
+    "quantity": 4,
+    "order_date": "2026-10-05",
+    "order_status": "DELIVERED",
+    "total_amount": 39933.56
+  },
+  {
+    "order_id": "ORD00176",
+    "customer_id": "CUST0087",
+    "product_id": "PROD0009",
+    "quantity": 5,
+    "order_date": "2026-09-17",
+    "order_status": "DELIVERED",
+    "total_amount": 14982.3
+  },
+  {
+    "order_id": "ORD00177",
+    "customer_id": "CUST0048",
+    "product_id": "PROD0004",
+    "quantity": 2,
+    "order_date": "2026-09-12",
+    "order_status": "PLACED",
+    "total_amount": 19966.78
+  },
+  {
+    "order_id": "ORD00178",
+    "customer_id": "CUST0072",
+    "product_id": "PROD0011",
+    "quantity": 5,
+    "order_date": "2025-11-15",
+    "order_status": "DELIVERED",
+    "total_amount": 10217.65
+  },
+  {
+    "order_id": "ORD00179",
+    "customer_id": "CUST0082",
+    "product_id": "PROD0027",
+    "quantity": 4,
+    "order_date": "2026-12-05",
+    "order_status": "DELIVERED",
+    "total_amount": 3063.4
+  },
+  {
+    "order_id": "ORD00180",
+    "customer_id": "CUST0084",
+    "product_id": "PROD0014",
+    "quantity": 1,
+    "order_date": "2026-04-23",
+    "order_status": "PLACED",
+    "total_amount": 3546.83
+  },
+  {
+    "order_id": "ORD00181",
+    "customer_id": "CUST0005",
+    "product_id": "PROD0010",
+    "quantity": 4,
+    "order_date": "2025-05-25",
+    "order_status": "PLACED",
+    "total_amount": 10465.48
+  },
+  {
+    "order_id": "ORD00182",
+    "customer_id": "CUST0069",
+    "product_id": "PROD0005",
+    "quantity": 4,
+    "order_date": "2026-10-27",
+    "order_status": "SHIPPED",
+    "total_amount": 33501.36
+  },
+  {
+    "order_id": "ORD00183",
+    "customer_id": "CUST0096",
+    "product_id": "PROD0023",
+    "quantity": 5,
+    "order_date": "2026-05-24",
+    "order_status": "DELIVERED",
+    "total_amount": 3686.85
+  },
+  {
+    "order_id": "ORD00184",
+    "customer_id": "CUST0094",
+    "product_id": "PROD0005",
+    "quantity": 4,
+    "order_date": "2026-04-05",
+    "order_status": "DELIVERED",
+    "total_amount": 33501.36
+  },
+  {
+    "order_id": "ORD00185",
+    "customer_id": "CUST0079",
+    "product_id": "PROD0014",
+    "quantity": 3,
+    "order_date": "2026-05-01",
+    "order_status": "DELIVERED",
+    "total_amount": 10640.49
+  },
+  {
+    "order_id": "ORD00186",
+    "customer_id": "CUST0028",
+    "product_id": "PROD0015",
+    "quantity": 4,
+    "order_date": "2026-06-11",
+    "order_status": "DELIVERED",
+    "total_amount": 18067.72
+  },
+  {
+    "order_id": "ORD00187",
+    "customer_id": "CUST0013",
+    "product_id": "PROD0022",
+    "quantity": 3,
+    "order_date": "2026-09-19",
+    "order_status": "CANCELLED",
+    "total_amount": 2533.38
+  },
+  {
+    "order_id": "ORD00188",
+    "customer_id": "CUST0083",
+    "product_id": "PROD0012",
+    "quantity": 1,
+    "order_date": "2026-08-18",
+    "order_status": "SHIPPED",
+    "total_amount": 2176.16
+  },
+  {
+    "order_id": "ORD00189",
+    "customer_id": "CUST0016",
+    "product_id": "PROD0028",
+    "quantity": 4,
+    "order_date": "2026-02-17",
+    "order_status": "DELIVERED",
+    "total_amount": 4871.88
+  },
+  {
+    "order_id": "ORD00190",
+    "customer_id": "CUST0083",
+    "product_id": "PROD0021",
+    "quantity": 5,
+    "order_date": "2026-05-14",
+    "order_status": "PLACED",
+    "total_amount": 4468.75
+  },
+  {
+    "order_id": "ORD00191",
+    "customer_id": "CUST0043",
+    "product_id": "PROD0008",
+    "quantity": 2,
+    "order_date": "2026-11-20",
+    "order_status": "SHIPPED",
+    "total_amount": 6466.78
+  },
+  {
+    "order_id": "ORD00192",
+    "customer_id": "CUST0098",
+    "product_id": "PROD0018",
+    "quantity": 2,
+    "order_date": "2026-03-03",
+    "order_status": "DELIVERED",
+    "total_amount": 23956.02
+  },
+  {
+    "order_id": "ORD00193",
+    "customer_id": "CUST0030",
+    "product_id": "PROD0011",
+    "quantity": 2,
+    "order_date": "2026-12-19",
+    "order_status": "CANCELLED",
+    "total_amount": 4087.06
+  },
+  {
+    "order_id": "ORD00194",
+    "customer_id": "CUST0001",
+    "product_id": "PROD0009",
+    "quantity": 2,
+    "order_date": "2026-10-29",
+    "order_status": "DELIVERED",
+    "total_amount": 5992.92
+  },
+  {
+    "order_id": "ORD00195",
+    "customer_id": "CUST0023",
+    "product_id": "PROD0004",
+    "quantity": 1,
+    "order_date": "2026-09-28",
+    "order_status": "PLACED",
+    "total_amount": 9983.39
+  },
+  {
+    "order_id": "ORD00196",
+    "customer_id": "CUST0031",
+    "product_id": "PROD0019",
+    "quantity": 3,
+    "order_date": "2026-10-19",
+    "order_status": "PLACED",
+    "total_amount": 2414.91
+  },
+  {
+    "order_id": "ORD00197",
+    "customer_id": "CUST0007",
+    "product_id": "PROD0005",
+    "quantity": 4,
+    "order_date": "2025-11-12",
+    "order_status": "DELIVERED",
+    "total_amount": 33501.36
+  },
+  {
+    "order_id": "ORD00198",
+    "customer_id": "CUST0061",
+    "product_id": "PROD0015",
+    "quantity": 3,
+    "order_date": "2026-05-27",
+    "order_status": "DELIVERED",
+    "total_amount": 13550.79
+  },
+  {
+    "order_id": "ORD00199",
+    "customer_id": "CUST0058",
+    "product_id": "PROD0017",
+    "quantity": 2,
+    "order_date": "2026-12-07",
+    "order_status": "PLACED",
+    "total_amount": 12005.42
+  },
+  {
+    "order_id": "ORD00200",
+    "customer_id": "CUST0085",
+    "product_id": "PROD0017",
+    "quantity": 3,
+    "order_date": "2026-09-11",
+    "order_status": "DELIVERED",
+    "total_amount": 18008.13
+  },
+  {
+    "order_id": "ORD00201",
+    "customer_id": "CUST0004",
+    "product_id": "PROD0002",
+    "quantity": 4,
+    "order_date": "2026-05-12",
+    "order_status": "DELIVERED",
+    "total_amount": 73939.48
+  },
+  {
+    "order_id": "ORD00202",
+    "customer_id": "CUST0014",
+    "product_id": "PROD0016",
+    "quantity": 4,
+    "order_date": "2026-05-19",
+    "order_status": "CANCELLED",
+    "total_amount": 6031.48
+  },
+  {
+    "order_id": "ORD00203",
+    "customer_id": "CUST0042",
+    "product_id": "PROD0020",
+    "quantity": 2,
+    "order_date": "2026-11-30",
+    "order_status": "PLACED",
+    "total_amount": 1917.04
+  },
+  {
+    "order_id": "ORD00204",
+    "customer_id": "CUST0080",
+    "product_id": "PROD0021",
+    "quantity": 5,
+    "order_date": "2026-09-08",
+    "order_status": "SHIPPED",
+    "total_amount": 4468.75
+  },
+  {
+    "order_id": "ORD00205",
+    "customer_id": "CUST0077",
+    "product_id": "PROD0017",
+    "quantity": 3,
+    "order_date": "2026-10-17",
+    "order_status": "DELIVERED",
+    "total_amount": 18008.13
+  },
+  {
+    "order_id": "ORD00206",
+    "customer_id": "CUST0056",
+    "product_id": "PROD0004",
+    "quantity": 1,
+    "order_date": "2026-12-27",
+    "order_status": "DELIVERED",
+    "total_amount": 9983.39
+  },
+  {
+    "order_id": "ORD00207",
+    "customer_id": "CUST0099",
+    "product_id": "PROD0018",
+    "quantity": 2,
+    "order_date": "2026-05-03",
+    "order_status": "DELIVERED",
+    "total_amount": 23956.02
+  },
+  {
+    "order_id": "ORD00208",
+    "customer_id": "CUST0030",
+    "product_id": "PROD0014",
+    "quantity": 3,
+    "order_date": "2026-12-21",
+    "order_status": "DELIVERED",
+    "total_amount": 10640.49
+  },
+  {
+    "order_id": "ORD00209",
+    "customer_id": "CUST0054",
+    "product_id": "PROD0024",
+    "quantity": 1,
+    "order_date": "2026-07-28",
+    "order_status": "DELIVERED",
+    "total_amount": 880.59
+  },
+  {
+    "order_id": "ORD00210",
+    "customer_id": "CUST0086",
+    "product_id": "PROD0009",
+    "quantity": 3,
+    "order_date": "2025-12-12",
+    "order_status": "DELIVERED",
+    "total_amount": 8989.38
+  },
+  {
+    "order_id": "ORD00211",
+    "customer_id": "CUST0061",
+    "product_id": "PROD0003",
+    "quantity": 1,
+    "order_date": "2026-11-06",
+    "order_status": "PLACED",
+    "total_amount": 4561.28
+  },
+  {
+    "order_id": "ORD00212",
+    "customer_id": "CUST0056",
+    "product_id": "PROD0004",
+    "quantity": 3,
+    "order_date": "2026-08-15",
+    "order_status": "DELIVERED",
+    "total_amount": 29950.17
+  },
+  {
+    "order_id": "ORD00213",
+    "customer_id": "CUST0076",
+    "product_id": "PROD0018",
+    "quantity": 5,
+    "order_date": "2026-03-21",
+    "order_status": "DELIVERED",
+    "total_amount": 59890.05
+  },
+  {
+    "order_id": "ORD00214",
+    "customer_id": "CUST0053",
+    "product_id": "PROD0012",
+    "quantity": 4,
+    "order_date": "2026-08-13",
+    "order_status": "CANCELLED",
+    "total_amount": 8704.64
+  },
+  {
+    "order_id": "ORD00215",
+    "customer_id": "CUST0077",
+    "product_id": "PROD0010",
+    "quantity": 3,
+    "order_date": "2025-10-24",
+    "order_status": "DELIVERED",
+    "total_amount": 7849.11
+  },
+  {
+    "order_id": "ORD00216",
+    "customer_id": "CUST0028",
+    "product_id": "PROD0005",
+    "quantity": 4,
+    "order_date": "2026-06-05",
+    "order_status": "DELIVERED",
+    "total_amount": 33501.36
+  },
+  {
+    "order_id": "ORD00217",
+    "customer_id": "CUST0045",
+    "product_id": "PROD0028",
+    "quantity": 5,
+    "order_date": "2026-03-30",
+    "order_status": "PLACED",
+    "total_amount": 6089.85
+  },
+  {
+    "order_id": "ORD00218",
+    "customer_id": "CUST0036",
+    "product_id": "PROD0019",
+    "quantity": 2,
+    "order_date": "2026-12-09",
+    "order_status": "DELIVERED",
+    "total_amount": 1609.94
+  },
+  {
+    "order_id": "ORD00219",
+    "customer_id": "CUST0072",
+    "product_id": "PROD0025",
+    "quantity": 5,
+    "order_date": "2026-12-22",
+    "order_status": "DELIVERED",
+    "total_amount": 9203.55
+  },
+  {
+    "order_id": "ORD00220",
+    "customer_id": "CUST0072",
+    "product_id": "PROD0001",
+    "quantity": 5,
+    "order_date": "2026-01-01",
+    "order_status": "PLACED",
+    "total_amount": 13028.1
+  },
+  {
+    "order_id": "ORD00221",
+    "customer_id": "CUST0035",
+    "product_id": "PROD0023",
+    "quantity": 3,
+    "order_date": "2026-11-23",
+    "order_status": "SHIPPED",
+    "total_amount": 2212.11
+  },
+  {
+    "order_id": "ORD00222",
+    "customer_id": "CUST0001",
+    "product_id": "PROD0006",
+    "quantity": 2,
+    "order_date": "2026-12-24",
+    "order_status": "DELIVERED",
+    "total_amount": 3352.72
+  },
+  {
+    "order_id": "ORD00223",
+    "customer_id": "CUST0009",
+    "product_id": "PROD0005",
+    "quantity": 1,
+    "order_date": "2025-09-10",
+    "order_status": "DELIVERED",
+    "total_amount": 8375.34
+  },
+  {
+    "order_id": "ORD00224",
+    "customer_id": "CUST0028",
+    "product_id": "PROD0013",
+    "quantity": 4,
+    "order_date": "2026-10-01",
+    "order_status": "SHIPPED",
+    "total_amount": 7870.32
+  },
+  {
+    "order_id": "ORD00225",
+    "customer_id": "CUST0048",
+    "product_id": "PROD0010",
+    "quantity": 3,
+    "order_date": "2026-10-31",
+    "order_status": "DELIVERED",
+    "total_amount": 7849.11
+  },
+  {
+    "order_id": "ORD00226",
+    "customer_id": "CUST0007",
+    "product_id": "PROD0005",
+    "quantity": 2,
+    "order_date": "2025-09-07",
+    "order_status": "DELIVERED",
+    "total_amount": 16750.68
+  },
+  {
+    "order_id": "ORD00227",
+    "customer_id": "CUST0035",
+    "product_id": "PROD0015",
+    "quantity": 4,
+    "order_date": "2026-04-14",
+    "order_status": "DELIVERED",
+    "total_amount": 18067.72
+  },
+  {
+    "order_id": "ORD00228",
+    "customer_id": "CUST0054",
+    "product_id": "PROD0009",
+    "quantity": 2,
+    "order_date": "2026-11-18",
+    "order_status": "DELIVERED",
+    "total_amount": 5992.92
+  },
+  {
+    "order_id": "ORD00229",
+    "customer_id": "CUST0045",
+    "product_id": "PROD0014",
+    "quantity": 1,
+    "order_date": "2026-02-15",
+    "order_status": "DELIVERED",
+    "total_amount": 3546.83
+  },
+  {
+    "order_id": "ORD00230",
+    "customer_id": "CUST0076",
+    "product_id": "PROD0016",
+    "quantity": 5,
+    "order_date": "2026-02-27",
+    "order_status": "PLACED",
+    "total_amount": 7539.35
+  },
+  {
+    "order_id": "ORD00231",
+    "customer_id": "CUST0051",
+    "product_id": "PROD0020",
+    "quantity": 1,
+    "order_date": "2025-04-28",
+    "order_status": "SHIPPED",
+    "total_amount": 958.52
+  },
+  {
+    "order_id": "ORD00232",
+    "customer_id": "CUST0028",
+    "product_id": "PROD0025",
+    "quantity": 2,
+    "order_date": "2026-06-21",
+    "order_status": "SHIPPED",
+    "total_amount": 3681.42
+  },
+  {
+    "order_id": "ORD00233",
+    "customer_id": "CUST0016",
+    "product_id": "PROD0001",
+    "quantity": 4,
+    "order_date": "2026-08-10",
+    "order_status": "PLACED",
+    "total_amount": 10422.48
+  },
+  {
+    "order_id": "ORD00234",
+    "customer_id": "CUST0049",
+    "product_id": "PROD0018",
+    "quantity": 2,
+    "order_date": "2026-10-30",
+    "order_status": "DELIVERED",
+    "total_amount": 23956.02
+  },
+  {
+    "order_id": "ORD00235",
+    "customer_id": "CUST0086",
+    "product_id": "PROD0026",
+    "quantity": 3,
+    "order_date": "2025-10-31",
+    "order_status": "SHIPPED",
+    "total_amount": 2959.05
+  },
+  {
+    "order_id": "ORD00236",
+    "customer_id": "CUST0095",
+    "product_id": "PROD0002",
+    "quantity": 4,
+    "order_date": "2025-09-15",
+    "order_status": "DELIVERED",
+    "total_amount": 73939.48
+  },
+  {
+    "order_id": "ORD00237",
+    "customer_id": "CUST0010",
+    "product_id": "PROD0028",
+    "quantity": 3,
+    "order_date": "2026-07-29",
+    "order_status": "DELIVERED",
+    "total_amount": 3653.91
+  },
+  {
+    "order_id": "ORD00238",
+    "customer_id": "CUST0052",
+    "product_id": "PROD0023",
+    "quantity": 4,
+    "order_date": "2026-01-25",
+    "order_status": "PLACED",
+    "total_amount": 2949.48
+  },
+  {
+    "order_id": "ORD00239",
+    "customer_id": "CUST0003",
+    "product_id": "PROD0011",
+    "quantity": 2,
+    "order_date": "2026-09-02",
+    "order_status": "DELIVERED",
+    "total_amount": 4087.06
+  },
+  {
+    "order_id": "ORD00240",
+    "customer_id": "CUST0047",
+    "product_id": "PROD0003",
+    "quantity": 4,
+    "order_date": "2026-09-25",
+    "order_status": "SHIPPED",
+    "total_amount": 18245.12
+  },
+  {
+    "order_id": "ORD00241",
+    "customer_id": "CUST0076",
+    "product_id": "PROD0013",
+    "quantity": 5,
+    "order_date": "2025-07-07",
+    "order_status": "SHIPPED",
+    "total_amount": 9837.9
+  },
+  {
+    "order_id": "ORD00242",
+    "customer_id": "CUST0040",
+    "product_id": "PROD0024",
+    "quantity": 3,
+    "order_date": "2026-09-27",
+    "order_status": "SHIPPED",
+    "total_amount": 2641.77
+  },
+  {
+    "order_id": "ORD00243",
+    "customer_id": "CUST0022",
+    "product_id": "PROD0003",
+    "quantity": 5,
+    "order_date": "2026-12-24",
+    "order_status": "PLACED",
+    "total_amount": 22806.4
+  },
+  {
+    "order_id": "ORD00244",
+    "customer_id": "CUST0066",
+    "product_id": "PROD0007",
+    "quantity": 3,
+    "order_date": "2026-03-01",
+    "order_status": "DELIVERED",
+    "total_amount": 3862.83
+  },
+  {
+    "order_id": "ORD00245",
+    "customer_id": "CUST0083",
+    "product_id": "PROD0027",
+    "quantity": 2,
+    "order_date": "2026-07-08",
+    "order_status": "PLACED",
+    "total_amount": 1531.7
+  },
+  {
+    "order_id": "ORD00246",
+    "customer_id": "CUST0033",
+    "product_id": "PROD0007",
+    "quantity": 2,
+    "order_date": "2026-12-26",
+    "order_status": "PLACED",
+    "total_amount": 2575.22
+  },
+  {
+    "order_id": "ORD00247",
+    "customer_id": "CUST0098",
+    "product_id": "PROD0021",
+    "quantity": 1,
+    "order_date": "2026-01-22",
+    "order_status": "CANCELLED",
+    "total_amount": 893.75
+  },
+  {
+    "order_id": "ORD00248",
+    "customer_id": "CUST0081",
+    "product_id": "PROD0016",
+    "quantity": 4,
+    "order_date": "2026-12-22",
+    "order_status": "DELIVERED",
+    "total_amount": 6031.48
+  },
+  {
+    "order_id": "ORD00249",
+    "customer_id": "CUST0073",
+    "product_id": "PROD0021",
+    "quantity": 5,
+    "order_date": "2026-06-08",
+    "order_status": "DELIVERED",
+    "total_amount": 4468.75
+  },
+  {
+    "order_id": "ORD00250",
+    "customer_id": "CUST0081",
+    "product_id": "PROD0011",
+    "quantity": 2,
+    "order_date": "2026-12-21",
+    "order_status": "PLACED",
+    "total_amount": 4087.06
+  },
+  {
+    "order_id": "ORD00251",
+    "customer_id": "CUST0057",
+    "product_id": "PROD0021",
+    "quantity": 3,
+    "order_date": "2026-08-30",
+    "order_status": "DELIVERED",
+    "total_amount": 2681.25
+  },
+  {
+    "order_id": "ORD00252",
+    "customer_id": "CUST0046",
+    "product_id": "PROD0017",
+    "quantity": 1,
+    "order_date": "2026-02-26",
+    "order_status": "DELIVERED",
+    "total_amount": 6002.71
+  },
+  {
+    "order_id": "ORD00253",
+    "customer_id": "CUST0005",
+    "product_id": "PROD0002",
+    "quantity": 3,
+    "order_date": "2025-11-16",
+    "order_status": "PLACED",
+    "total_amount": 55454.61
+  },
+  {
+    "order_id": "ORD00254",
+    "customer_id": "CUST0012",
+    "product_id": "PROD0020",
+    "quantity": 5,
+    "order_date": "2026-10-07",
+    "order_status": "SHIPPED",
+    "total_amount": 4792.6
+  },
+  {
+    "order_id": "ORD00255",
+    "customer_id": "CUST0075",
+    "product_id": "PROD0018",
+    "quantity": 1,
+    "order_date": "2026-06-03",
+    "order_status": "CANCELLED",
+    "total_amount": 11978.01
+  },
+  {
+    "order_id": "ORD00256",
+    "customer_id": "CUST0074",
+    "product_id": "PROD0021",
+    "quantity": 2,
+    "order_date": "2026-07-11",
+    "order_status": "DELIVERED",
+    "total_amount": 1787.5
+  },
+  {
+    "order_id": "ORD00257",
+    "customer_id": "CUST0065",
+    "product_id": "PROD0005",
+    "quantity": 1,
+    "order_date": "2026-12-25",
+    "order_status": "PLACED",
+    "total_amount": 8375.34
+  },
+  {
+    "order_id": "ORD00258",
+    "customer_id": "CUST0044",
+    "product_id": "PROD0023",
+    "quantity": 1,
+    "order_date": "2026-11-05",
+    "order_status": "DELIVERED",
+    "total_amount": 737.37
+  },
+  {
+    "order_id": "ORD00259",
+    "customer_id": "CUST0006",
+    "product_id": "PROD0008",
+    "quantity": 4,
+    "order_date": "2026-04-04",
+    "order_status": "DELIVERED",
+    "total_amount": 12933.56
+  },
+  {
+    "order_id": "ORD00260",
+    "customer_id": "CUST0079",
+    "product_id": "PROD0006",
+    "quantity": 3,
+    "order_date": "2026-10-22",
+    "order_status": "CANCELLED",
+    "total_amount": 5029.08
+  },
+  {
+    "order_id": "ORD00261",
+    "customer_id": "CUST0050",
+    "product_id": "PROD0014",
+    "quantity": 3,
+    "order_date": "2026-11-06",
+    "order_status": "DELIVERED",
+    "total_amount": 10640.49
+  },
+  {
+    "order_id": "ORD00262",
+    "customer_id": "CUST0081",
+    "product_id": "PROD0021",
+    "quantity": 3,
+    "order_date": "2026-11-03",
+    "order_status": "SHIPPED",
+    "total_amount": 2681.25
+  },
+  {
+    "order_id": "ORD00263",
+    "customer_id": "CUST0072",
+    "product_id": "PROD0022",
+    "quantity": 4,
+    "order_date": "2026-01-18",
+    "order_status": "SHIPPED",
+    "total_amount": 3377.84
+  },
+  {
+    "order_id": "ORD00264",
+    "customer_id": "CUST0085",
+    "product_id": "PROD0030",
+    "quantity": 5,
+    "order_date": "2026-04-06",
+    "order_status": "SHIPPED",
+    "total_amount": 4201.7
+  },
+  {
+    "order_id": "ORD00265",
+    "customer_id": "CUST0075",
+    "product_id": "PROD0022",
+    "quantity": 2,
+    "order_date": "2026-02-21",
+    "order_status": "SHIPPED",
+    "total_amount": 1688.92
+  },
+  {
+    "order_id": "ORD00266",
+    "customer_id": "CUST0084",
+    "product_id": "PROD0023",
+    "quantity": 4,
+    "order_date": "2026-04-18",
+    "order_status": "DELIVERED",
+    "total_amount": 2949.48
+  },
+  {
+    "order_id": "ORD00267",
+    "customer_id": "CUST0011",
+    "product_id": "PROD0010",
+    "quantity": 5,
+    "order_date": "2026-06-17",
+    "order_status": "DELIVERED",
+    "total_amount": 13081.85
+  },
+  {
+    "order_id": "ORD00268",
+    "customer_id": "CUST0043",
+    "product_id": "PROD0027",
+    "quantity": 2,
+    "order_date": "2026-10-12",
+    "order_status": "PLACED",
+    "total_amount": 1531.7
+  },
+  {
+    "order_id": "ORD00269",
+    "customer_id": "CUST0086",
+    "product_id": "PROD0014",
+    "quantity": 5,
+    "order_date": "2026-03-29",
+    "order_status": "PLACED",
+    "total_amount": 17734.15
+  },
+  {
+    "order_id": "ORD00270",
+    "customer_id": "CUST0040",
+    "product_id": "PROD0006",
+    "quantity": 2,
+    "order_date": "2026-10-12",
+    "order_status": "CANCELLED",
+    "total_amount": 3352.72
+  },
+  {
+    "order_id": "ORD00271",
+    "customer_id": "CUST0063",
+    "product_id": "PROD0007",
+    "quantity": 2,
+    "order_date": "2026-08-22",
+    "order_status": "PLACED",
+    "total_amount": 2575.22
+  },
+  {
+    "order_id": "ORD00272",
+    "customer_id": "CUST0038",
+    "product_id": "PROD0028",
+    "quantity": 1,
+    "order_date": "2026-12-26",
+    "order_status": "DELIVERED",
+    "total_amount": 1217.97
+  },
+  {
+    "order_id": "ORD00273",
+    "customer_id": "CUST0095",
+    "product_id": "PROD0029",
+    "quantity": 5,
+    "order_date": "2025-09-25",
+    "order_status": "DELIVERED",
+    "total_amount": 2270.15
+  },
+  {
+    "order_id": "ORD00274",
+    "customer_id": "CUST0099",
+    "product_id": "PROD0020",
+    "quantity": 2,
+    "order_date": "2026-07-27",
+    "order_status": "SHIPPED",
+    "total_amount": 1917.04
+  },
+  {
+    "order_id": "ORD00275",
+    "customer_id": "CUST0021",
+    "product_id": "PROD0006",
+    "quantity": 5,
+    "order_date": "2026-04-05",
+    "order_status": "DELIVERED",
+    "total_amount": 8381.8
+  },
+  {
+    "order_id": "ORD00276",
+    "customer_id": "CUST0006",
+    "product_id": "PROD0014",
+    "quantity": 3,
+    "order_date": "2026-08-04",
+    "order_status": "DELIVERED",
+    "total_amount": 10640.49
+  },
+  {
+    "order_id": "ORD00277",
+    "customer_id": "CUST0057",
+    "product_id": "PROD0020",
+    "quantity": 3,
+    "order_date": "2026-10-13",
+    "order_status": "SHIPPED",
+    "total_amount": 2875.56
+  },
+  {
+    "order_id": "ORD00278",
+    "customer_id": "CUST0031",
+    "product_id": "PROD0010",
+    "quantity": 4,
+    "order_date": "2026-11-10",
+    "order_status": "SHIPPED",
+    "total_amount": 10465.48
+  },
+  {
+    "order_id": "ORD00279",
+    "customer_id": "CUST0074",
+    "product_id": "PROD0015",
+    "quantity": 4,
+    "order_date": "2026-11-02",
+    "order_status": "SHIPPED",
+    "total_amount": 18067.72
+  },
+  {
+    "order_id": "ORD00280",
+    "customer_id": "CUST0049",
+    "product_id": "PROD0017",
+    "quantity": 5,
+    "order_date": "2026-10-09",
+    "order_status": "CANCELLED",
+    "total_amount": 30013.55
+  },
+  {
+    "order_id": "ORD00281",
+    "customer_id": "CUST0026",
+    "product_id": "PROD0026",
+    "quantity": 5,
+    "order_date": "2025-10-18",
+    "order_status": "DELIVERED",
+    "total_amount": 4931.75
+  },
+  {
+    "order_id": "ORD00282",
+    "customer_id": "CUST0007",
+    "product_id": "PROD0021",
+    "quantity": 4,
+    "order_date": "2026-08-03",
+    "order_status": "DELIVERED",
+    "total_amount": 3575.0
+  },
+  {
+    "order_id": "ORD00283",
+    "customer_id": "CUST0014",
+    "product_id": "PROD0023",
+    "quantity": 5,
+    "order_date": "2026-06-14",
+    "order_status": "SHIPPED",
+    "total_amount": 3686.85
+  },
+  {
+    "order_id": "ORD00284",
+    "customer_id": "CUST0098",
+    "product_id": "PROD0006",
+    "quantity": 3,
+    "order_date": "2026-10-28",
+    "order_status": "CANCELLED",
+    "total_amount": 5029.08
+  },
+  {
+    "order_id": "ORD00285",
+    "customer_id": "CUST0019",
+    "product_id": "PROD0027",
+    "quantity": 4,
+    "order_date": "2026-03-08",
+    "order_status": "CANCELLED",
+    "total_amount": 3063.4
+  },
+  {
+    "order_id": "ORD00286",
+    "customer_id": "CUST0029",
+    "product_id": "PROD0027",
+    "quantity": 4,
+    "order_date": "2026-07-24",
+    "order_status": "CANCELLED",
+    "total_amount": 3063.4
+  },
+  {
+    "order_id": "ORD00287",
+    "customer_id": "CUST0054",
+    "product_id": "PROD0002",
+    "quantity": 4,
+    "order_date": "2026-09-14",
+    "order_status": "SHIPPED",
+    "total_amount": 73939.48
+  },
+  {
+    "order_id": "ORD00288",
+    "customer_id": "CUST0050",
+    "product_id": "PROD0003",
+    "quantity": 3,
+    "order_date": "2026-03-18",
+    "order_status": "PLACED",
+    "total_amount": 13683.84
+  },
+  {
+    "order_id": "ORD00289",
+    "customer_id": "CUST0013",
+    "product_id": "PROD0027",
+    "quantity": 3,
+    "order_date": "2026-02-27",
+    "order_status": "PLACED",
+    "total_amount": 2297.55
+  },
+  {
+    "order_id": "ORD00290",
+    "customer_id": "CUST0037",
+    "product_id": "PROD0030",
+    "quantity": 4,
+    "order_date": "2025-09-08",
+    "order_status": "DELIVERED",
+    "total_amount": 3361.36
+  },
+  {
+    "order_id": "ORD00291",
+    "customer_id": "CUST0061",
+    "product_id": "PROD0015",
+    "quantity": 5,
+    "order_date": "2025-09-09",
+    "order_status": "CANCELLED",
+    "total_amount": 22584.65
+  },
+  {
+    "order_id": "ORD00292",
+    "customer_id": "CUST0003",
+    "product_id": "PROD0009",
+    "quantity": 2,
+    "order_date": "2025-10-19",
+    "order_status": "DELIVERED",
+    "total_amount": 5992.92
+  },
+  {
+    "order_id": "ORD00293",
+    "customer_id": "CUST0094",
+    "product_id": "PROD0020",
+    "quantity": 5,
+    "order_date": "2026-09-18",
+    "order_status": "PLACED",
+    "total_amount": 4792.6
+  },
+  {
+    "order_id": "ORD00294",
+    "customer_id": "CUST0037",
+    "product_id": "PROD0008",
+    "quantity": 3,
+    "order_date": "2025-08-21",
+    "order_status": "PLACED",
+    "total_amount": 9700.17
+  },
+  {
+    "order_id": "ORD00295",
+    "customer_id": "CUST0054",
+    "product_id": "PROD0021",
+    "quantity": 5,
+    "order_date": "2026-09-03",
+    "order_status": "PLACED",
+    "total_amount": 4468.75
+  },
+  {
+    "order_id": "ORD00296",
+    "customer_id": "CUST0064",
+    "product_id": "PROD0020",
+    "quantity": 5,
+    "order_date": "2025-08-18",
+    "order_status": "DELIVERED",
+    "total_amount": 4792.6
+  },
+  {
+    "order_id": "ORD00297",
+    "customer_id": "CUST0074",
+    "product_id": "PROD0008",
+    "quantity": 2,
+    "order_date": "2026-07-03",
+    "order_status": "DELIVERED",
+    "total_amount": 6466.78
+  },
+  {
+    "order_id": "ORD00298",
+    "customer_id": "CUST0079",
+    "product_id": "PROD0012",
+    "quantity": 2,
+    "order_date": "2026-11-14",
+    "order_status": "PLACED",
+    "total_amount": 4352.32
+  },
+  {
+    "order_id": "ORD00299",
+    "customer_id": "CUST0086",
+    "product_id": "PROD0003",
+    "quantity": 5,
+    "order_date": "2026-03-28",
+    "order_status": "PLACED",
+    "total_amount": 22806.4
+  },
+  {
+    "order_id": "ORD00300",
+    "customer_id": "CUST0068",
+    "product_id": "PROD0018",
+    "quantity": 5,
+    "order_date": "2026-12-15",
+    "order_status": "DELIVERED",
+    "total_amount": 59890.05
+  },
+  {
+    "order_id": "ORD00301",
+    "customer_id": "CUST0050",
+    "product_id": "PROD0028",
+    "quantity": 4,
+    "order_date": "2025-12-16",
+    "order_status": "DELIVERED",
+    "total_amount": 4871.88
+  },
+  {
+    "order_id": "ORD00302",
+    "customer_id": "CUST0048",
+    "product_id": "PROD0009",
+    "quantity": 1,
+    "order_date": "2026-07-15",
+    "order_status": "DELIVERED",
+    "total_amount": 2996.46
+  },
+  {
+    "order_id": "ORD00303",
+    "customer_id": "CUST0045",
+    "product_id": "PROD0008",
+    "quantity": 1,
+    "order_date": "2026-10-23",
+    "order_status": "DELIVERED",
+    "total_amount": 3233.39
+  },
+  {
+    "order_id": "ORD00304",
+    "customer_id": "CUST0097",
+    "product_id": "PROD0011",
+    "quantity": 2,
+    "order_date": "2026-08-09",
+    "order_status": "SHIPPED",
+    "total_amount": 4087.06
+  },
+  {
+    "order_id": "ORD00305",
+    "customer_id": "CUST0044",
+    "product_id": "PROD0027",
+    "quantity": 2,
+    "order_date": "2026-09-25",
+    "order_status": "CANCELLED",
+    "total_amount": 1531.7
+  },
+  {
+    "order_id": "ORD00306",
+    "customer_id": "CUST0062",
+    "product_id": "PROD0021",
+    "quantity": 2,
+    "order_date": "2026-02-16",
+    "order_status": "PLACED",
+    "total_amount": 1787.5
+  },
+  {
+    "order_id": "ORD00307",
+    "customer_id": "CUST0100",
+    "product_id": "PROD0015",
+    "quantity": 1,
+    "order_date": "2026-12-03",
+    "order_status": "SHIPPED",
+    "total_amount": 4516.93
+  },
+  {
+    "order_id": "ORD00308",
+    "customer_id": "CUST0026",
+    "product_id": "PROD0029",
+    "quantity": 1,
+    "order_date": "2026-01-17",
+    "order_status": "CANCELLED",
+    "total_amount": 454.03
+  },
+  {
+    "order_id": "ORD00309",
+    "customer_id": "CUST0066",
+    "product_id": "PROD0013",
+    "quantity": 5,
+    "order_date": "2026-07-04",
+    "order_status": "SHIPPED",
+    "total_amount": 9837.9
+  },
+  {
+    "order_id": "ORD00310",
+    "customer_id": "CUST0097",
+    "product_id": "PROD0021",
+    "quantity": 2,
+    "order_date": "2026-10-10",
+    "order_status": "SHIPPED",
+    "total_amount": 1787.5
+  },
+  {
+    "order_id": "ORD00311",
+    "customer_id": "CUST0100",
+    "product_id": "PROD0002",
+    "quantity": 3,
+    "order_date": "2026-12-02",
+    "order_status": "PLACED",
+    "total_amount": 55454.61
+  },
+  {
+    "order_id": "ORD00312",
+    "customer_id": "CUST0048",
+    "product_id": "PROD0014",
+    "quantity": 4,
+    "order_date": "2026-08-27",
+    "order_status": "CANCELLED",
+    "total_amount": 14187.32
+  },
+  {
+    "order_id": "ORD00313",
+    "customer_id": "CUST0050",
+    "product_id": "PROD0011",
+    "quantity": 2,
+    "order_date": "2026-08-05",
+    "order_status": "DELIVERED",
+    "total_amount": 4087.06
+  },
+  {
+    "order_id": "ORD00314",
+    "customer_id": "CUST0048",
+    "product_id": "PROD0030",
+    "quantity": 5,
+    "order_date": "2026-05-30",
+    "order_status": "DELIVERED",
+    "total_amount": 4201.7
+  },
+  {
+    "order_id": "ORD00315",
+    "customer_id": "CUST0094",
+    "product_id": "PROD0014",
+    "quantity": 1,
+    "order_date": "2026-09-22",
+    "order_status": "DELIVERED",
+    "total_amount": 3546.83
+  },
+  {
+    "order_id": "ORD00316",
+    "customer_id": "CUST0024",
+    "product_id": "PROD0018",
+    "quantity": 3,
+    "order_date": "2026-02-15",
+    "order_status": "PLACED",
+    "total_amount": 35934.03
+  },
+  {
+    "order_id": "ORD00317",
+    "customer_id": "CUST0042",
+    "product_id": "PROD0022",
+    "quantity": 3,
+    "order_date": "2026-12-15",
+    "order_status": "DELIVERED",
+    "total_amount": 2533.38
+  },
+  {
+    "order_id": "ORD00318",
+    "customer_id": "CUST0092",
+    "product_id": "PROD0014",
+    "quantity": 2,
+    "order_date": "2026-11-24",
+    "order_status": "DELIVERED",
+    "total_amount": 7093.66
+  },
+  {
+    "order_id": "ORD00319",
+    "customer_id": "CUST0058",
+    "product_id": "PROD0002",
+    "quantity": 3,
+    "order_date": "2026-12-07",
+    "order_status": "CANCELLED",
+    "total_amount": 55454.61
+  },
+  {
+    "order_id": "ORD00320",
+    "customer_id": "CUST0036",
+    "product_id": "PROD0021",
+    "quantity": 1,
+    "order_date": "2026-06-05",
+    "order_status": "DELIVERED",
+    "total_amount": 893.75
+  },
+  {
+    "order_id": "ORD00321",
+    "customer_id": "CUST0052",
+    "product_id": "PROD0012",
+    "quantity": 5,
+    "order_date": "2026-10-14",
+    "order_status": "DELIVERED",
+    "total_amount": 10880.8
+  },
+  {
+    "order_id": "ORD00322",
+    "customer_id": "CUST0021",
+    "product_id": "PROD0001",
+    "quantity": 2,
+    "order_date": "2026-11-18",
+    "order_status": "DELIVERED",
+    "total_amount": 5211.24
+  },
+  {
+    "order_id": "ORD00323",
+    "customer_id": "CUST0057",
+    "product_id": "PROD0002",
+    "quantity": 2,
+    "order_date": "2026-07-08",
+    "order_status": "SHIPPED",
+    "total_amount": 36969.74
+  },
+  {
+    "order_id": "ORD00324",
+    "customer_id": "CUST0083",
+    "product_id": "PROD0012",
+    "quantity": 3,
+    "order_date": "2026-08-15",
+    "order_status": "CANCELLED",
+    "total_amount": 6528.48
+  },
+  {
+    "order_id": "ORD00325",
+    "customer_id": "CUST0005",
+    "product_id": "PROD0020",
+    "quantity": 2,
+    "order_date": "2026-12-23",
+    "order_status": "DELIVERED",
+    "total_amount": 1917.04
+  },
+  {
+    "order_id": "ORD00326",
+    "customer_id": "CUST0048",
+    "product_id": "PROD0012",
+    "quantity": 4,
+    "order_date": "2026-02-22",
+    "order_status": "DELIVERED",
+    "total_amount": 8704.64
+  },
+  {
+    "order_id": "ORD00327",
+    "customer_id": "CUST0068",
+    "product_id": "PROD0012",
+    "quantity": 4,
+    "order_date": "2026-12-03",
+    "order_status": "DELIVERED",
+    "total_amount": 8704.64
+  },
+  {
+    "order_id": "ORD00328",
+    "customer_id": "CUST0032",
+    "product_id": "PROD0004",
+    "quantity": 1,
+    "order_date": "2026-10-06",
+    "order_status": "PLACED",
+    "total_amount": 9983.39
+  },
+  {
+    "order_id": "ORD00329",
+    "customer_id": "CUST0067",
+    "product_id": "PROD0013",
+    "quantity": 5,
+    "order_date": "2025-07-08",
+    "order_status": "SHIPPED",
+    "total_amount": 9837.9
+  },
+  {
+    "order_id": "ORD00330",
+    "customer_id": "CUST0034",
+    "product_id": "PROD0023",
+    "quantity": 4,
+    "order_date": "2026-06-28",
+    "order_status": "CANCELLED",
+    "total_amount": 2949.48
+  },
+  {
+    "order_id": "ORD00331",
+    "customer_id": "CUST0037",
+    "product_id": "PROD0023",
+    "quantity": 4,
+    "order_date": "2025-11-09",
+    "order_status": "PLACED",
+    "total_amount": 2949.48
+  },
+  {
+    "order_id": "ORD00332",
+    "customer_id": "CUST0010",
+    "product_id": "PROD0015",
+    "quantity": 2,
+    "order_date": "2026-10-08",
+    "order_status": "DELIVERED",
+    "total_amount": 9033.86
+  },
+  {
+    "order_id": "ORD00333",
+    "customer_id": "CUST0012",
+    "product_id": "PROD0026",
+    "quantity": 3,
+    "order_date": "2026-12-28",
+    "order_status": "SHIPPED",
+    "total_amount": 2959.05
+  },
+  {
+    "order_id": "ORD00334",
+    "customer_id": "CUST0009",
+    "product_id": "PROD0018",
+    "quantity": 5,
+    "order_date": "2026-04-02",
+    "order_status": "CANCELLED",
+    "total_amount": 59890.05
+  },
+  {
+    "order_id": "ORD00335",
+    "customer_id": "CUST0021",
+    "product_id": "PROD0023",
+    "quantity": 2,
+    "order_date": "2026-07-15",
+    "order_status": "DELIVERED",
+    "total_amount": 1474.74
+  },
+  {
+    "order_id": "ORD00336",
+    "customer_id": "CUST0016",
+    "product_id": "PROD0007",
+    "quantity": 2,
+    "order_date": "2026-05-03",
+    "order_status": "DELIVERED",
+    "total_amount": 2575.22
+  },
+  {
+    "order_id": "ORD00337",
+    "customer_id": "CUST0004",
+    "product_id": "PROD0012",
+    "quantity": 5,
+    "order_date": "2026-11-03",
+    "order_status": "SHIPPED",
+    "total_amount": 10880.8
+  },
+  {
+    "order_id": "ORD00338",
+    "customer_id": "CUST0071",
+    "product_id": "PROD0005",
+    "quantity": 5,
+    "order_date": "2026-12-08",
+    "order_status": "PLACED",
+    "total_amount": 41876.7
+  },
+  {
+    "order_id": "ORD00339",
+    "customer_id": "CUST0040",
+    "product_id": "PROD0013",
+    "quantity": 4,
+    "order_date": "2026-11-05",
+    "order_status": "DELIVERED",
+    "total_amount": 7870.32
+  },
+  {
+    "order_id": "ORD00340",
+    "customer_id": "CUST0053",
+    "product_id": "PROD0027",
+    "quantity": 5,
+    "order_date": "2026-08-18",
+    "order_status": "PLACED",
+    "total_amount": 3829.25
+  },
+  {
+    "order_id": "ORD00341",
+    "customer_id": "CUST0041",
+    "product_id": "PROD0021",
+    "quantity": 1,
+    "order_date": "2026-04-29",
+    "order_status": "DELIVERED",
+    "total_amount": 893.75
+  },
+  {
+    "order_id": "ORD00342",
+    "customer_id": "CUST0067",
+    "product_id": "PROD0012",
+    "quantity": 2,
+    "order_date": "2026-09-25",
+    "order_status": "DELIVERED",
+    "total_amount": 4352.32
+  },
+  {
+    "order_id": "ORD00343",
+    "customer_id": "CUST0024",
+    "product_id": "PROD0025",
+    "quantity": 2,
+    "order_date": "2026-04-13",
+    "order_status": "DELIVERED",
+    "total_amount": 3681.42
+  },
+  {
+    "order_id": "ORD00344",
+    "customer_id": "CUST0008",
+    "product_id": "PROD0027",
+    "quantity": 1,
+    "order_date": "2026-12-22",
+    "order_status": "PLACED",
+    "total_amount": 765.85
+  },
+  {
+    "order_id": "ORD00345",
+    "customer_id": "CUST0022",
+    "product_id": "PROD0006",
+    "quantity": 3,
+    "order_date": "2026-11-28",
+    "order_status": "SHIPPED",
+    "total_amount": 5029.08
+  },
+  {
+    "order_id": "ORD00346",
+    "customer_id": "CUST0067",
+    "product_id": "PROD0029",
+    "quantity": 3,
+    "order_date": "2025-05-29",
+    "order_status": "SHIPPED",
+    "total_amount": 1362.09
+  },
+  {
+    "order_id": "ORD00347",
+    "customer_id": "CUST0082",
+    "product_id": "PROD0018",
+    "quantity": 3,
+    "order_date": "2025-10-30",
+    "order_status": "DELIVERED",
+    "total_amount": 35934.03
+  },
+  {
+    "order_id": "ORD00348",
+    "customer_id": "CUST0079",
+    "product_id": "PROD0018",
+    "quantity": 1,
+    "order_date": "2026-12-28",
+    "order_status": "DELIVERED",
+    "total_amount": 11978.01
+  },
+  {
+    "order_id": "ORD00349",
+    "customer_id": "CUST0076",
+    "product_id": "PROD0019",
+    "quantity": 2,
+    "order_date": "2025-10-10",
+    "order_status": "DELIVERED",
+    "total_amount": 1609.94
+  },
+  {
+    "order_id": "ORD00350",
+    "customer_id": "CUST0093",
+    "product_id": "PROD0029",
+    "quantity": 5,
+    "order_date": "2026-02-16",
+    "order_status": "DELIVERED",
+    "total_amount": 2270.15
+  },
+  {
+    "order_id": "ORD00351",
+    "customer_id": "CUST0073",
+    "product_id": "PROD0002",
+    "quantity": 1,
+    "order_date": "2026-02-04",
+    "order_status": "PLACED",
+    "total_amount": 18484.87
+  },
+  {
+    "order_id": "ORD00352",
+    "customer_id": "CUST0083",
+    "product_id": "PROD0025",
+    "quantity": 5,
+    "order_date": "2026-07-15",
+    "order_status": "DELIVERED",
+    "total_amount": 9203.55
+  },
+  {
+    "order_id": "ORD00353",
+    "customer_id": "CUST0099",
+    "product_id": "PROD0019",
+    "quantity": 4,
+    "order_date": "2026-08-07",
+    "order_status": "DELIVERED",
+    "total_amount": 3219.88
+  },
+  {
+    "order_id": "ORD00354",
+    "customer_id": "CUST0064",
+    "product_id": "PROD0029",
+    "quantity": 5,
+    "order_date": "2026-01-05",
+    "order_status": "DELIVERED",
+    "total_amount": 2270.15
+  },
+  {
+    "order_id": "ORD00355",
+    "customer_id": "CUST0039",
+    "product_id": "PROD0016",
+    "quantity": 2,
+    "order_date": "2026-04-22",
+    "order_status": "SHIPPED",
+    "total_amount": 3015.74
+  },
+  {
+    "order_id": "ORD00356",
+    "customer_id": "CUST0010",
+    "product_id": "PROD0023",
+    "quantity": 1,
+    "order_date": "2025-12-27",
+    "order_status": "DELIVERED",
+    "total_amount": 737.37
+  },
+  {
+    "order_id": "ORD00357",
+    "customer_id": "CUST0062",
+    "product_id": "PROD0015",
+    "quantity": 2,
+    "order_date": "2026-06-01",
+    "order_status": "DELIVERED",
+    "total_amount": 9033.86
+  },
+  {
+    "order_id": "ORD00358",
+    "customer_id": "CUST0041",
+    "product_id": "PROD0028",
+    "quantity": 3,
+    "order_date": "2026-09-21",
+    "order_status": "CANCELLED",
+    "total_amount": 3653.91
+  },
+  {
+    "order_id": "ORD00359",
+    "customer_id": "CUST0045",
+    "product_id": "PROD0013",
+    "quantity": 2,
+    "order_date": "2026-10-17",
+    "order_status": "SHIPPED",
+    "total_amount": 3935.16
+  },
+  {
+    "order_id": "ORD00360",
+    "customer_id": "CUST0072",
+    "product_id": "PROD0004",
+    "quantity": 3,
+    "order_date": "2025-12-06",
+    "order_status": "DELIVERED",
+    "total_amount": 29950.17
+  },
+  {
+    "order_id": "ORD00361",
+    "customer_id": "CUST0035",
+    "product_id": "PROD0015",
+    "quantity": 2,
+    "order_date": "2025-10-20",
+    "order_status": "PLACED",
+    "total_amount": 9033.86
+  },
+  {
+    "order_id": "ORD00362",
+    "customer_id": "CUST0038",
+    "product_id": "PROD0013",
+    "quantity": 5,
+    "order_date": "2026-12-20",
+    "order_status": "SHIPPED",
+    "total_amount": 9837.9
+  },
+  {
+    "order_id": "ORD00363",
+    "customer_id": "CUST0021",
+    "product_id": "PROD0027",
+    "quantity": 3,
+    "order_date": "2026-11-02",
+    "order_status": "DELIVERED",
+    "total_amount": 2297.55
+  },
+  {
+    "order_id": "ORD00364",
+    "customer_id": "CUST0025",
+    "product_id": "PROD0025",
+    "quantity": 2,
+    "order_date": "2026-10-02",
+    "order_status": "CANCELLED",
+    "total_amount": 3681.42
+  },
+  {
+    "order_id": "ORD00365",
+    "customer_id": "CUST0060",
+    "product_id": "PROD0016",
+    "quantity": 3,
+    "order_date": "2026-10-15",
+    "order_status": "PLACED",
+    "total_amount": 4523.61
+  },
+  {
+    "order_id": "ORD00366",
+    "customer_id": "CUST0051",
+    "product_id": "PROD0017",
+    "quantity": 4,
+    "order_date": "2025-12-23",
+    "order_status": "SHIPPED",
+    "total_amount": 24010.84
+  },
+  {
+    "order_id": "ORD00367",
+    "customer_id": "CUST0046",
+    "product_id": "PROD0002",
+    "quantity": 1,
+    "order_date": "2026-01-28",
+    "order_status": "DELIVERED",
+    "total_amount": 18484.87
+  },
+  {
+    "order_id": "ORD00368",
+    "customer_id": "CUST0084",
+    "product_id": "PROD0022",
+    "quantity": 4,
+    "order_date": "2026-07-07",
+    "order_status": "DELIVERED",
+    "total_amount": 3377.84
+  },
+  {
+    "order_id": "ORD00369",
+    "customer_id": "CUST0014",
+    "product_id": "PROD0014",
+    "quantity": 2,
+    "order_date": "2026-08-25",
+    "order_status": "DELIVERED",
+    "total_amount": 7093.66
+  },
+  {
+    "order_id": "ORD00370",
+    "customer_id": "CUST0098",
+    "product_id": "PROD0013",
+    "quantity": 3,
+    "order_date": "2025-09-09",
+    "order_status": "DELIVERED",
+    "total_amount": 5902.74
+  },
+  {
+    "order_id": "ORD00371",
+    "customer_id": "CUST0073",
+    "product_id": "PROD0018",
+    "quantity": 2,
+    "order_date": "2026-06-28",
+    "order_status": "DELIVERED",
+    "total_amount": 23956.02
+  },
+  {
+    "order_id": "ORD00372",
+    "customer_id": "CUST0010",
+    "product_id": "PROD0013",
+    "quantity": 5,
+    "order_date": "2026-05-26",
+    "order_status": "DELIVERED",
+    "total_amount": 9837.9
+  },
+  {
+    "order_id": "ORD00373",
+    "customer_id": "CUST0036",
+    "product_id": "PROD0027",
+    "quantity": 5,
+    "order_date": "2026-11-07",
+    "order_status": "DELIVERED",
+    "total_amount": 3829.25
+  },
+  {
+    "order_id": "ORD00374",
+    "customer_id": "CUST0017",
+    "product_id": "PROD0004",
+    "quantity": 4,
+    "order_date": "2026-03-01",
+    "order_status": "DELIVERED",
+    "total_amount": 39933.56
+  },
+  {
+    "order_id": "ORD00375",
+    "customer_id": "CUST0044",
+    "product_id": "PROD0018",
+    "quantity": 3,
+    "order_date": "2025-11-01",
+    "order_status": "PLACED",
+    "total_amount": 35934.03
+  },
+  {
+    "order_id": "ORD00376",
+    "customer_id": "CUST0066",
+    "product_id": "PROD0013",
+    "quantity": 5,
+    "order_date": "2025-04-17",
+    "order_status": "PLACED",
+    "total_amount": 9837.9
+  },
+  {
+    "order_id": "ORD00377",
+    "customer_id": "CUST0018",
+    "product_id": "PROD0023",
+    "quantity": 3,
+    "order_date": "2026-07-17",
+    "order_status": "DELIVERED",
+    "total_amount": 2212.11
+  },
+  {
+    "order_id": "ORD00378",
+    "customer_id": "CUST0020",
+    "product_id": "PROD0020",
+    "quantity": 5,
+    "order_date": "2026-10-26",
+    "order_status": "SHIPPED",
+    "total_amount": 4792.6
+  },
+  {
+    "order_id": "ORD00379",
+    "customer_id": "CUST0079",
+    "product_id": "PROD0011",
+    "quantity": 2,
+    "order_date": "2026-11-02",
+    "order_status": "CANCELLED",
+    "total_amount": 4087.06
+  },
+  {
+    "order_id": "ORD00380",
+    "customer_id": "CUST0095",
+    "product_id": "PROD0027",
+    "quantity": 3,
+    "order_date": "2026-07-06",
+    "order_status": "SHIPPED",
+    "total_amount": 2297.55
+  },
+  {
+    "order_id": "ORD00381",
+    "customer_id": "CUST0066",
+    "product_id": "PROD0018",
+    "quantity": 4,
+    "order_date": "2026-10-04",
+    "order_status": "SHIPPED",
+    "total_amount": 47912.04
+  },
+  {
+    "order_id": "ORD00382",
+    "customer_id": "CUST0003",
+    "product_id": "PROD0012",
+    "quantity": 3,
+    "order_date": "2025-09-08",
+    "order_status": "CANCELLED",
+    "total_amount": 6528.48
+  },
+  {
+    "order_id": "ORD00383",
+    "customer_id": "CUST0075",
+    "product_id": "PROD0010",
+    "quantity": 1,
+    "order_date": "2026-11-01",
+    "order_status": "DELIVERED",
+    "total_amount": 2616.37
+  },
+  {
+    "order_id": "ORD00384",
+    "customer_id": "CUST0084",
+    "product_id": "PROD0026",
+    "quantity": 5,
+    "order_date": "2026-12-03",
+    "order_status": "SHIPPED",
+    "total_amount": 4931.75
+  },
+  {
+    "order_id": "ORD00385",
+    "customer_id": "CUST0007",
+    "product_id": "PROD0019",
+    "quantity": 4,
+    "order_date": "2026-01-09",
+    "order_status": "DELIVERED",
+    "total_amount": 3219.88
+  },
+  {
+    "order_id": "ORD00386",
+    "customer_id": "CUST0093",
+    "product_id": "PROD0020",
+    "quantity": 4,
+    "order_date": "2025-08-06",
+    "order_status": "DELIVERED",
+    "total_amount": 3834.08
+  },
+  {
+    "order_id": "ORD00387",
+    "customer_id": "CUST0032",
+    "product_id": "PROD0002",
+    "quantity": 5,
+    "order_date": "2026-09-18",
+    "order_status": "PLACED",
+    "total_amount": 92424.35
+  },
+  {
+    "order_id": "ORD00388",
+    "customer_id": "CUST0003",
+    "product_id": "PROD0015",
+    "quantity": 3,
+    "order_date": "2026-07-21",
+    "order_status": "PLACED",
+    "total_amount": 13550.79
+  },
+  {
+    "order_id": "ORD00389",
+    "customer_id": "CUST0089",
+    "product_id": "PROD0007",
+    "quantity": 4,
+    "order_date": "2026-07-23",
+    "order_status": "DELIVERED",
+    "total_amount": 5150.44
+  },
+  {
+    "order_id": "ORD00390",
+    "customer_id": "CUST0061",
+    "product_id": "PROD0028",
+    "quantity": 1,
+    "order_date": "2026-09-03",
+    "order_status": "PLACED",
+    "total_amount": 1217.97
+  },
+  {
+    "order_id": "ORD00391",
+    "customer_id": "CUST0027",
+    "product_id": "PROD0018",
+    "quantity": 3,
+    "order_date": "2026-07-24",
+    "order_status": "DELIVERED",
+    "total_amount": 35934.03
+  },
+  {
+    "order_id": "ORD00392",
+    "customer_id": "CUST0049",
+    "product_id": "PROD0011",
+    "quantity": 2,
+    "order_date": "2026-10-19",
+    "order_status": "CANCELLED",
+    "total_amount": 4087.06
+  },
+  {
+    "order_id": "ORD00393",
+    "customer_id": "CUST0044",
+    "product_id": "PROD0018",
+    "quantity": 3,
+    "order_date": "2026-03-04",
+    "order_status": "DELIVERED",
+    "total_amount": 35934.03
+  },
+  {
+    "order_id": "ORD00394",
+    "customer_id": "CUST0025",
+    "product_id": "PROD0008",
+    "quantity": 3,
+    "order_date": "2026-11-01",
+    "order_status": "SHIPPED",
+    "total_amount": 9700.17
+  },
+  {
+    "order_id": "ORD00395",
+    "customer_id": "CUST0039",
+    "product_id": "PROD0025",
+    "quantity": 3,
+    "order_date": "2025-10-01",
+    "order_status": "DELIVERED",
+    "total_amount": 5522.13
+  },
+  {
+    "order_id": "ORD00396",
+    "customer_id": "CUST0063",
+    "product_id": "PROD0011",
+    "quantity": 4,
+    "order_date": "2026-10-15",
+    "order_status": "DELIVERED",
+    "total_amount": 8174.12
+  },
+  {
+    "order_id": "ORD00397",
+    "customer_id": "CUST0093",
+    "product_id": "PROD0009",
+    "quantity": 3,
+    "order_date": "2025-07-10",
+    "order_status": "DELIVERED",
+    "total_amount": 8989.38
+  },
+  {
+    "order_id": "ORD00398",
+    "customer_id": "CUST0070",
+    "product_id": "PROD0013",
+    "quantity": 4,
+    "order_date": "2026-11-06",
+    "order_status": "CANCELLED",
+    "total_amount": 7870.32
+  },
+  {
+    "order_id": "ORD00399",
+    "customer_id": "CUST0019",
+    "product_id": "PROD0010",
+    "quantity": 1,
+    "order_date": "2026-06-17",
+    "order_status": "CANCELLED",
+    "total_amount": 2616.37
+  },
+  {
+    "order_id": "ORD00400",
+    "customer_id": "CUST0011",
+    "product_id": "PROD0012",
+    "quantity": 4,
+    "order_date": "2026-11-07",
+    "order_status": "SHIPPED",
+    "total_amount": 8704.64
+  },
+  {
+    "order_id": "ORD00401",
+    "customer_id": "CUST0062",
+    "product_id": "PROD0007",
+    "quantity": 2,
+    "order_date": "2026-09-10",
+    "order_status": "SHIPPED",
+    "total_amount": 2575.22
+  },
+  {
+    "order_id": "ORD00402",
+    "customer_id": "CUST0072",
+    "product_id": "PROD0023",
+    "quantity": 3,
+    "order_date": "2025-08-21",
+    "order_status": "PLACED",
+    "total_amount": 2212.11
+  },
+  {
+    "order_id": "ORD00403",
+    "customer_id": "CUST0095",
+    "product_id": "PROD0019",
+    "quantity": 2,
+    "order_date": "2026-01-08",
+    "order_status": "PLACED",
+    "total_amount": 1609.94
+  },
+  {
+    "order_id": "ORD00404",
+    "customer_id": "CUST0068",
+    "product_id": "PROD0008",
+    "quantity": 2,
+    "order_date": "2026-11-16",
+    "order_status": "PLACED",
+    "total_amount": 6466.78
+  },
+  {
+    "order_id": "ORD00405",
+    "customer_id": "CUST0043",
+    "product_id": "PROD0023",
+    "quantity": 4,
+    "order_date": "2025-08-01",
+    "order_status": "DELIVERED",
+    "total_amount": 2949.48
+  },
+  {
+    "order_id": "ORD00406",
+    "customer_id": "CUST0018",
+    "product_id": "PROD0001",
+    "quantity": 5,
+    "order_date": "2025-08-27",
+    "order_status": "DELIVERED",
+    "total_amount": 13028.1
+  },
+  {
+    "order_id": "ORD00407",
+    "customer_id": "CUST0061",
+    "product_id": "PROD0016",
+    "quantity": 2,
+    "order_date": "2026-09-29",
+    "order_status": "CANCELLED",
+    "total_amount": 3015.74
+  },
+  {
+    "order_id": "ORD00408",
+    "customer_id": "CUST0042",
+    "product_id": "PROD0010",
+    "quantity": 1,
+    "order_date": "2026-12-01",
+    "order_status": "DELIVERED",
+    "total_amount": 2616.37
+  },
+  {
+    "order_id": "ORD00409",
+    "customer_id": "CUST0030",
+    "product_id": "PROD0018",
+    "quantity": 1,
+    "order_date": "2026-12-27",
+    "order_status": "CANCELLED",
+    "total_amount": 11978.01
+  },
+  {
+    "order_id": "ORD00410",
+    "customer_id": "CUST0054",
+    "product_id": "PROD0029",
+    "quantity": 2,
+    "order_date": "2026-05-18",
+    "order_status": "CANCELLED",
+    "total_amount": 908.06
+  },
+  {
+    "order_id": "ORD00411",
+    "customer_id": "CUST0051",
+    "product_id": "PROD0026",
+    "quantity": 4,
+    "order_date": "2025-10-28",
+    "order_status": "CANCELLED",
+    "total_amount": 3945.4
+  },
+  {
+    "order_id": "ORD00412",
+    "customer_id": "CUST0038",
+    "product_id": "PROD0029",
+    "quantity": 1,
+    "order_date": "2026-11-24",
+    "order_status": "SHIPPED",
+    "total_amount": 454.03
+  },
+  {
+    "order_id": "ORD00413",
+    "customer_id": "CUST0078",
+    "product_id": "PROD0004",
+    "quantity": 3,
+    "order_date": "2026-07-28",
+    "order_status": "DELIVERED",
+    "total_amount": 29950.17
+  },
+  {
+    "order_id": "ORD00414",
+    "customer_id": "CUST0083",
+    "product_id": "PROD0018",
+    "quantity": 5,
+    "order_date": "2026-09-12",
+    "order_status": "CANCELLED",
+    "total_amount": 59890.05
+  },
+  {
+    "order_id": "ORD00415",
+    "customer_id": "CUST0018",
+    "product_id": "PROD0028",
+    "quantity": 5,
+    "order_date": "2026-07-11",
+    "order_status": "SHIPPED",
+    "total_amount": 6089.85
+  },
+  {
+    "order_id": "ORD00416",
+    "customer_id": "CUST0015",
+    "product_id": "PROD0011",
+    "quantity": 2,
+    "order_date": "2026-06-30",
+    "order_status": "DELIVERED",
+    "total_amount": 4087.06
+  },
+  {
+    "order_id": "ORD00417",
+    "customer_id": "CUST0092",
+    "product_id": "PROD0006",
+    "quantity": 1,
+    "order_date": "2026-12-06",
+    "order_status": "SHIPPED",
+    "total_amount": 1676.36
+  },
+  {
+    "order_id": "ORD00418",
+    "customer_id": "CUST0038",
+    "product_id": "PROD0019",
+    "quantity": 2,
+    "order_date": "2026-12-05",
+    "order_status": "DELIVERED",
+    "total_amount": 1609.94
+  },
+  {
+    "order_id": "ORD00419",
+    "customer_id": "CUST0082",
+    "product_id": "PROD0029",
+    "quantity": 4,
+    "order_date": "2026-10-24",
+    "order_status": "DELIVERED",
+    "total_amount": 1816.12
+  },
+  {
+    "order_id": "ORD00420",
+    "customer_id": "CUST0042",
+    "product_id": "PROD0003",
+    "quantity": 4,
+    "order_date": "2026-12-02",
+    "order_status": "PLACED",
+    "total_amount": 18245.12
+  },
+  {
+    "order_id": "ORD00421",
+    "customer_id": "CUST0018",
+    "product_id": "PROD0016",
+    "quantity": 3,
+    "order_date": "2025-11-28",
+    "order_status": "PLACED",
+    "total_amount": 4523.61
+  },
+  {
+    "order_id": "ORD00422",
+    "customer_id": "CUST0050",
+    "product_id": "PROD0008",
+    "quantity": 4,
+    "order_date": "2026-12-14",
+    "order_status": "SHIPPED",
+    "total_amount": 12933.56
+  },
+  {
+    "order_id": "ORD00423",
+    "customer_id": "CUST0043",
+    "product_id": "PROD0010",
+    "quantity": 5,
+    "order_date": "2026-11-28",
+    "order_status": "PLACED",
+    "total_amount": 13081.85
+  },
+  {
+    "order_id": "ORD00424",
+    "customer_id": "CUST0084",
+    "product_id": "PROD0012",
+    "quantity": 2,
+    "order_date": "2026-03-14",
+    "order_status": "DELIVERED",
+    "total_amount": 4352.32
+  },
+  {
+    "order_id": "ORD00425",
+    "customer_id": "CUST0060",
+    "product_id": "PROD0010",
+    "quantity": 2,
+    "order_date": "2026-09-21",
+    "order_status": "DELIVERED",
+    "total_amount": 5232.74
+  },
+  {
+    "order_id": "ORD00426",
+    "customer_id": "CUST0091",
+    "product_id": "PROD0025",
+    "quantity": 3,
+    "order_date": "2026-10-23",
+    "order_status": "PLACED",
+    "total_amount": 5522.13
+  },
+  {
+    "order_id": "ORD00427",
+    "customer_id": "CUST0038",
+    "product_id": "PROD0012",
+    "quantity": 5,
+    "order_date": "2026-12-08",
+    "order_status": "SHIPPED",
+    "total_amount": 10880.8
+  },
+  {
+    "order_id": "ORD00428",
+    "customer_id": "CUST0018",
+    "product_id": "PROD0016",
+    "quantity": 2,
+    "order_date": "2026-06-27",
+    "order_status": "DELIVERED",
+    "total_amount": 3015.74
+  },
+  {
+    "order_id": "ORD00429",
+    "customer_id": "CUST0078",
+    "product_id": "PROD0012",
+    "quantity": 4,
+    "order_date": "2026-12-11",
+    "order_status": "CANCELLED",
+    "total_amount": 8704.64
+  },
+  {
+    "order_id": "ORD00430",
+    "customer_id": "CUST0097",
+    "product_id": "PROD0018",
+    "quantity": 2,
+    "order_date": "2026-09-30",
+    "order_status": "DELIVERED",
+    "total_amount": 23956.02
+  },
+  {
+    "order_id": "ORD00431",
+    "customer_id": "CUST0077",
+    "product_id": "PROD0028",
+    "quantity": 1,
+    "order_date": "2026-10-10",
+    "order_status": "DELIVERED",
+    "total_amount": 1217.97
+  },
+  {
+    "order_id": "ORD00432",
+    "customer_id": "CUST0047",
+    "product_id": "PROD0003",
+    "quantity": 5,
+    "order_date": "2026-09-26",
+    "order_status": "PLACED",
+    "total_amount": 22806.4
+  },
+  {
+    "order_id": "ORD00433",
+    "customer_id": "CUST0071",
+    "product_id": "PROD0029",
+    "quantity": 5,
+    "order_date": "2026-06-16",
+    "order_status": "DELIVERED",
+    "total_amount": 2270.15
+  },
+  {
+    "order_id": "ORD00434",
+    "customer_id": "CUST0020",
+    "product_id": "PROD0006",
+    "quantity": 3,
+    "order_date": "2026-12-14",
+    "order_status": "DELIVERED",
+    "total_amount": 5029.08
+  },
+  {
+    "order_id": "ORD00435",
+    "customer_id": "CUST0088",
+    "product_id": "PROD0007",
+    "quantity": 5,
+    "order_date": "2026-11-22",
+    "order_status": "PLACED",
+    "total_amount": 6438.05
+  },
+  {
+    "order_id": "ORD00436",
+    "customer_id": "CUST0066",
+    "product_id": "PROD0015",
+    "quantity": 1,
+    "order_date": "2026-06-14",
+    "order_status": "PLACED",
+    "total_amount": 4516.93
+  },
+  {
+    "order_id": "ORD00437",
+    "customer_id": "CUST0054",
+    "product_id": "PROD0015",
+    "quantity": 5,
+    "order_date": "2026-05-23",
+    "order_status": "DELIVERED",
+    "total_amount": 22584.65
+  },
+  {
+    "order_id": "ORD00438",
+    "customer_id": "CUST0087",
+    "product_id": "PROD0026",
+    "quantity": 3,
+    "order_date": "2026-03-17",
+    "order_status": "SHIPPED",
+    "total_amount": 2959.05
+  },
+  {
+    "order_id": "ORD00439",
+    "customer_id": "CUST0001",
+    "product_id": "PROD0024",
+    "quantity": 2,
+    "order_date": "2026-12-26",
+    "order_status": "PLACED",
+    "total_amount": 1761.18
+  },
+  {
+    "order_id": "ORD00440",
+    "customer_id": "CUST0055",
+    "product_id": "PROD0012",
+    "quantity": 1,
+    "order_date": "2026-11-10",
+    "order_status": "CANCELLED",
+    "total_amount": 2176.16
+  },
+  {
+    "order_id": "ORD00441",
+    "customer_id": "CUST0009",
+    "product_id": "PROD0030",
+    "quantity": 4,
+    "order_date": "2025-07-11",
+    "order_status": "SHIPPED",
+    "total_amount": 3361.36
+  },
+  {
+    "order_id": "ORD00442",
+    "customer_id": "CUST0024",
+    "product_id": "PROD0025",
+    "quantity": 2,
+    "order_date": "2026-10-01",
+    "order_status": "DELIVERED",
+    "total_amount": 3681.42
+  },
+  {
+    "order_id": "ORD00443",
+    "customer_id": "CUST0094",
+    "product_id": "PROD0021",
+    "quantity": 4,
+    "order_date": "2026-08-24",
+    "order_status": "CANCELLED",
+    "total_amount": 3575.0
+  },
+  {
+    "order_id": "ORD00444",
+    "customer_id": "CUST0049",
+    "product_id": "PROD0015",
+    "quantity": 4,
+    "order_date": "2026-09-28",
+    "order_status": "PLACED",
+    "total_amount": 18067.72
+  },
+  {
+    "order_id": "ORD00445",
+    "customer_id": "CUST0085",
+    "product_id": "PROD0028",
+    "quantity": 5,
+    "order_date": "2026-03-29",
+    "order_status": "DELIVERED",
+    "total_amount": 6089.85
+  },
+  {
+    "order_id": "ORD00446",
+    "customer_id": "CUST0045",
+    "product_id": "PROD0004",
+    "quantity": 2,
+    "order_date": "2026-06-25",
+    "order_status": "SHIPPED",
+    "total_amount": 19966.78
+  },
+  {
+    "order_id": "ORD00447",
+    "customer_id": "CUST0017",
+    "product_id": "PROD0024",
+    "quantity": 2,
+    "order_date": "2025-02-15",
+    "order_status": "DELIVERED",
+    "total_amount": 1761.18
+  },
+  {
+    "order_id": "ORD00448",
+    "customer_id": "CUST0039",
+    "product_id": "PROD0015",
+    "quantity": 5,
+    "order_date": "2026-05-11",
+    "order_status": "DELIVERED",
+    "total_amount": 22584.65
+  },
+  {
+    "order_id": "ORD00449",
+    "customer_id": "CUST0030",
+    "product_id": "PROD0008",
+    "quantity": 4,
+    "order_date": "2026-11-21",
+    "order_status": "PLACED",
+    "total_amount": 12933.56
+  },
+  {
+    "order_id": "ORD00450",
+    "customer_id": "CUST0025",
+    "product_id": "PROD0030",
+    "quantity": 1,
+    "order_date": "2026-02-05",
+    "order_status": "DELIVERED",
+    "total_amount": 840.34
+  },
+  {
+    "order_id": "ORD00451",
+    "customer_id": "CUST0054",
+    "product_id": "PROD0020",
+    "quantity": 1,
+    "order_date": "2026-07-09",
+    "order_status": "SHIPPED",
+    "total_amount": 958.52
+  },
+  {
+    "order_id": "ORD00452",
+    "customer_id": "CUST0013",
+    "product_id": "PROD0020",
+    "quantity": 1,
+    "order_date": "2026-07-31",
+    "order_status": "DELIVERED",
+    "total_amount": 958.52
+  },
+  {
+    "order_id": "ORD00453",
+    "customer_id": "CUST0091",
+    "product_id": "PROD0028",
+    "quantity": 1,
+    "order_date": "2026-07-01",
+    "order_status": "DELIVERED",
+    "total_amount": 1217.97
+  },
+  {
+    "order_id": "ORD00454",
+    "customer_id": "CUST0052",
+    "product_id": "PROD0015",
+    "quantity": 2,
+    "order_date": "2026-06-02",
+    "order_status": "SHIPPED",
+    "total_amount": 9033.86
+  },
+  {
+    "order_id": "ORD00455",
+    "customer_id": "CUST0100",
+    "product_id": "PROD0002",
+    "quantity": 2,
+    "order_date": "2026-12-17",
+    "order_status": "CANCELLED",
+    "total_amount": 36969.74
+  },
+  {
+    "order_id": "ORD00456",
+    "customer_id": "CUST0030",
+    "product_id": "PROD0027",
+    "quantity": 5,
+    "order_date": "2026-11-19",
+    "order_status": "DELIVERED",
+    "total_amount": 3829.25
+  },
+  {
+    "order_id": "ORD00457",
+    "customer_id": "CUST0099",
+    "product_id": "PROD0022",
+    "quantity": 3,
+    "order_date": "2026-01-24",
+    "order_status": "SHIPPED",
+    "total_amount": 2533.38
+  },
+  {
+    "order_id": "ORD00458",
+    "customer_id": "CUST0019",
+    "product_id": "PROD0022",
+    "quantity": 5,
+    "order_date": "2026-05-14",
+    "order_status": "DELIVERED",
+    "total_amount": 4222.3
+  },
+  {
+    "order_id": "ORD00459",
+    "customer_id": "CUST0036",
+    "product_id": "PROD0002",
+    "quantity": 5,
+    "order_date": "2026-10-15",
+    "order_status": "DELIVERED",
+    "total_amount": 92424.35
+  },
+  {
+    "order_id": "ORD00460",
+    "customer_id": "CUST0023",
+    "product_id": "PROD0021",
+    "quantity": 4,
+    "order_date": "2026-11-22",
+    "order_status": "DELIVERED",
+    "total_amount": 3575.0
+  },
+  {
+    "order_id": "ORD00461",
+    "customer_id": "CUST0045",
+    "product_id": "PROD0021",
+    "quantity": 4,
+    "order_date": "2026-10-30",
+    "order_status": "DELIVERED",
+    "total_amount": 3575.0
+  },
+  {
+    "order_id": "ORD00462",
+    "customer_id": "CUST0090",
+    "product_id": "PROD0014",
+    "quantity": 4,
+    "order_date": "2025-07-26",
+    "order_status": "SHIPPED",
+    "total_amount": 14187.32
+  },
+  {
+    "order_id": "ORD00463",
+    "customer_id": "CUST0024",
+    "product_id": "PROD0025",
+    "quantity": 5,
+    "order_date": "2026-05-04",
+    "order_status": "SHIPPED",
+    "total_amount": 9203.55
+  },
+  {
+    "order_id": "ORD00464",
+    "customer_id": "CUST0029",
+    "product_id": "PROD0010",
+    "quantity": 2,
+    "order_date": "2026-11-18",
+    "order_status": "CANCELLED",
+    "total_amount": 5232.74
+  },
+  {
+    "order_id": "ORD00465",
+    "customer_id": "CUST0072",
+    "product_id": "PROD0014",
+    "quantity": 4,
+    "order_date": "2026-10-25",
+    "order_status": "DELIVERED",
+    "total_amount": 14187.32
+  },
+  {
+    "order_id": "ORD00466",
+    "customer_id": "CUST0050",
+    "product_id": "PROD0008",
+    "quantity": 3,
+    "order_date": "2026-03-08",
+    "order_status": "SHIPPED",
+    "total_amount": 9700.17
+  },
+  {
+    "order_id": "ORD00467",
+    "customer_id": "CUST0011",
+    "product_id": "PROD0030",
+    "quantity": 4,
+    "order_date": "2026-06-14",
+    "order_status": "PLACED",
+    "total_amount": 3361.36
+  },
+  {
+    "order_id": "ORD00468",
+    "customer_id": "CUST0093",
+    "product_id": "PROD0027",
+    "quantity": 2,
+    "order_date": "2025-04-29",
+    "order_status": "SHIPPED",
+    "total_amount": 1531.7
+  },
+  {
+    "order_id": "ORD00469",
+    "customer_id": "CUST0087",
+    "product_id": "PROD0020",
+    "quantity": 5,
+    "order_date": "2026-03-26",
+    "order_status": "DELIVERED",
+    "total_amount": 4792.6
+  },
+  {
+    "order_id": "ORD00470",
+    "customer_id": "CUST0025",
+    "product_id": "PROD0026",
+    "quantity": 5,
+    "order_date": "2026-11-02",
+    "order_status": "SHIPPED",
+    "total_amount": 4931.75
+  },
+  {
+    "order_id": "ORD00471",
+    "customer_id": "CUST0027",
+    "product_id": "PROD0028",
+    "quantity": 3,
+    "order_date": "2026-01-21",
+    "order_status": "CANCELLED",
+    "total_amount": 3653.91
+  },
+  {
+    "order_id": "ORD00472",
+    "customer_id": "CUST0002",
+    "product_id": "PROD0007",
+    "quantity": 2,
+    "order_date": "2026-10-19",
+    "order_status": "PLACED",
+    "total_amount": 2575.22
+  },
+  {
+    "order_id": "ORD00473",
+    "customer_id": "CUST0097",
+    "product_id": "PROD0016",
+    "quantity": 2,
+    "order_date": "2026-09-19",
+    "order_status": "SHIPPED",
+    "total_amount": 3015.74
+  },
+  {
+    "order_id": "ORD00474",
+    "customer_id": "CUST0031",
+    "product_id": "PROD0018",
+    "quantity": 3,
+    "order_date": "2026-11-22",
+    "order_status": "SHIPPED",
+    "total_amount": 35934.03
+  },
+  {
+    "order_id": "ORD00475",
+    "customer_id": "CUST0069",
+    "product_id": "PROD0021",
+    "quantity": 3,
+    "order_date": "2026-09-19",
+    "order_status": "SHIPPED",
+    "total_amount": 2681.25
+  },
+  {
+    "order_id": "ORD00476",
+    "customer_id": "CUST0066",
+    "product_id": "PROD0029",
+    "quantity": 4,
+    "order_date": "2026-06-27",
+    "order_status": "PLACED",
+    "total_amount": 1816.12
+  },
+  {
+    "order_id": "ORD00477",
+    "customer_id": "CUST0093",
+    "product_id": "PROD0016",
+    "quantity": 3,
+    "order_date": "2025-10-02",
+    "order_status": "SHIPPED",
+    "total_amount": 4523.61
+  },
+  {
+    "order_id": "ORD00478",
+    "customer_id": "CUST0053",
+    "product_id": "PROD0002",
+    "quantity": 5,
+    "order_date": "2026-09-25",
+    "order_status": "DELIVERED",
+    "total_amount": 92424.35
+  },
+  {
+    "order_id": "ORD00479",
+    "customer_id": "CUST0003",
+    "product_id": "PROD0009",
+    "quantity": 5,
+    "order_date": "2026-07-20",
+    "order_status": "SHIPPED",
+    "total_amount": 14982.3
+  },
+  {
+    "order_id": "ORD00480",
+    "customer_id": "CUST0026",
+    "product_id": "PROD0011",
+    "quantity": 2,
+    "order_date": "2026-02-19",
+    "order_status": "DELIVERED",
+    "total_amount": 4087.06
+  },
+  {
+    "order_id": "ORD00481",
+    "customer_id": "CUST0032",
+    "product_id": "PROD0016",
+    "quantity": 5,
+    "order_date": "2026-08-26",
+    "order_status": "CANCELLED",
+    "total_amount": 7539.35
+  },
+  {
+    "order_id": "ORD00482",
+    "customer_id": "CUST0044",
+    "product_id": "PROD0009",
+    "quantity": 4,
+    "order_date": "2026-10-22",
+    "order_status": "DELIVERED",
+    "total_amount": 11985.84
+  },
+  {
+    "order_id": "ORD00483",
+    "customer_id": "CUST0094",
+    "product_id": "PROD0026",
+    "quantity": 3,
+    "order_date": "2026-05-11",
+    "order_status": "PLACED",
+    "total_amount": 2959.05
+  },
+  {
+    "order_id": "ORD00484",
+    "customer_id": "CUST0070",
+    "product_id": "PROD0016",
+    "quantity": 2,
+    "order_date": "2026-12-26",
+    "order_status": "CANCELLED",
+    "total_amount": 3015.74
+  },
+  {
+    "order_id": "ORD00485",
+    "customer_id": "CUST0008",
+    "product_id": "PROD0017",
+    "quantity": 1,
+    "order_date": "2026-05-09",
+    "order_status": "CANCELLED",
+    "total_amount": 6002.71
+  },
+  {
+    "order_id": "ORD00486",
+    "customer_id": "CUST0086",
+    "product_id": "PROD0002",
+    "quantity": 1,
+    "order_date": "2026-04-24",
+    "order_status": "PLACED",
+    "total_amount": 18484.87
+  },
+  {
+    "order_id": "ORD00487",
+    "customer_id": "CUST0081",
+    "product_id": "PROD0008",
+    "quantity": 1,
+    "order_date": "2026-11-14",
+    "order_status": "PLACED",
+    "total_amount": 3233.39
+  },
+  {
+    "order_id": "ORD00488",
+    "customer_id": "CUST0065",
+    "product_id": "PROD0015",
+    "quantity": 3,
+    "order_date": "2026-12-22",
+    "order_status": "DELIVERED",
+    "total_amount": 13550.79
+  },
+  {
+    "order_id": "ORD00489",
+    "customer_id": "CUST0086",
+    "product_id": "PROD0030",
+    "quantity": 5,
+    "order_date": "2026-05-30",
+    "order_status": "DELIVERED",
+    "total_amount": 4201.7
+  },
+  {
+    "order_id": "ORD00490",
+    "customer_id": "CUST0003",
+    "product_id": "PROD0001",
+    "quantity": 5,
+    "order_date": "2026-12-04",
+    "order_status": "DELIVERED",
+    "total_amount": 13028.1
+  },
+  {
+    "order_id": "ORD00491",
+    "customer_id": "CUST0003",
+    "product_id": "PROD0017",
+    "quantity": 3,
+    "order_date": "2026-11-18",
+    "order_status": "CANCELLED",
+    "total_amount": 18008.13
+  },
+  {
+    "order_id": "ORD00492",
+    "customer_id": "CUST0003",
+    "product_id": "PROD0017",
+    "quantity": 4,
+    "order_date": "2025-11-18",
+    "order_status": "PLACED",
+    "total_amount": 24010.84
+  },
+  {
+    "order_id": "ORD00493",
+    "customer_id": "CUST0013",
+    "product_id": "PROD0017",
+    "quantity": 2,
+    "order_date": "2026-04-17",
+    "order_status": "PLACED",
+    "total_amount": 12005.42
+  },
+  {
+    "order_id": "ORD00494",
+    "customer_id": "CUST0068",
+    "product_id": "PROD0009",
+    "quantity": 3,
+    "order_date": "2026-11-30",
+    "order_status": "DELIVERED",
+    "total_amount": 8989.38
+  },
+  {
+    "order_id": "ORD00495",
+    "customer_id": "CUST0011",
+    "product_id": "PROD0012",
+    "quantity": 4,
+    "order_date": "2026-07-30",
+    "order_status": "DELIVERED",
+    "total_amount": 8704.64
+  },
+  {
+    "order_id": "ORD00496",
+    "customer_id": "CUST0090",
+    "product_id": "PROD0008",
+    "quantity": 3,
+    "order_date": "2025-05-17",
+    "order_status": "DELIVERED",
+    "total_amount": 9700.17
+  },
+  {
+    "order_id": "ORD00497",
+    "customer_id": "CUST0084",
+    "product_id": "PROD0025",
+    "quantity": 1,
+    "order_date": "2026-03-30",
+    "order_status": "DELIVERED",
+    "total_amount": 1840.71
+  },
+  {
+    "order_id": "ORD00498",
+    "customer_id": "CUST0049",
+    "product_id": "PROD0018",
+    "quantity": 4,
+    "order_date": "2026-07-08",
+    "order_status": "DELIVERED",
+    "total_amount": 47912.04
+  },
+  {
+    "order_id": "ORD00499",
+    "customer_id": "CUST0090",
+    "product_id": "PROD0006",
+    "quantity": 1,
+    "order_date": "2026-07-20",
+    "order_status": "DELIVERED",
+    "total_amount": 1676.36
+  },
+  {
+    "order_id": "ORD00500",
+    "customer_id": "CUST0083",
+    "product_id": "PROD0026",
+    "quantity": 3,
+    "order_date": "2026-09-30",
+    "order_status": "CANCELLED",
+    "total_amount": 2959.05
+  }
+]

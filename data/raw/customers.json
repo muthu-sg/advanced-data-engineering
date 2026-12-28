@@ -1,0 +1,702 @@
+[
+  {
+    "customer_id": "CUST0001",
+    "customer_name": "Aryan Maharaj",
+    "email": "aryan.maharaj.0001@gmail.com",
+    "city": "Chennai",
+    "registration_date": "2026-10-13"
+  },
+  {
+    "customer_id": "CUST0002",
+    "customer_name": "Udant Dewan",
+    "email": "udant.dewan.0002@outlook.com",
+    "city": "Madurai",
+    "registration_date": "2025-10-05"
+  },
+  {
+    "customer_id": "CUST0003",
+    "customer_name": "Gagan Sami",
+    "email": "gagan.sami.0003@gmail.com",
+    "city": "Hyderabad",
+    "registration_date": "2025-05-19"
+  },
+  {
+    "customer_id": "CUST0004",
+    "customer_name": "Ayushman Chander",
+    "email": "ayushman.chander.0004@example.com",
+    "city": "Chennai",
+    "registration_date": "2025-03-27"
+  },
+  {
+    "customer_id": "CUST0005",
+    "customer_name": "Viraj Tiwari",
+    "email": "viraj.tiwari.0005@gmail.com",
+    "city": "Madurai",
+    "registration_date": "2025-01-27"
+  },
+  {
+    "customer_id": "CUST0006",
+    "customer_name": "Rushil Saini",
+    "email": "rushil.saini.0006@gmail.com",
+    "city": "Hyderabad",
+    "registration_date": "2025-08-23"
+  },
+  {
+    "customer_id": "CUST0007",
+    "customer_name": "Saumya Mall",
+    "email": "saumya.mall.0007@example.com",
+    "city": "Madurai",
+    "registration_date": "2025-07-19"
+  },
+  {
+    "customer_id": "CUST0008",
+    "customer_name": "Nathaniel Sami",
+    "email": "nathaniel.sami.0008@yahoo.in",
+    "city": "Chennai",
+    "registration_date": "2026-04-01"
+  },
+  {
+    "customer_id": "CUST0009",
+    "customer_name": "Arunima Dugal",
+    "email": "arunima.dugal.0009@example.com",
+    "city": "Coimbatore",
+    "registration_date": "2025-06-09"
+  },
+  {
+    "customer_id": "CUST0010",
+    "customer_name": "Gayathri Chaudry",
+    "email": "gayathri.chaudry.0010@outlook.com",
+    "city": "Madurai",
+    "registration_date": "2025-10-08"
+  },
+  {
+    "customer_id": "CUST0011",
+    "customer_name": "Lajita Chatterjee",
+    "email": "lajita.chatterjee.0011@gmail.com",
+    "city": "Chennai",
+    "registration_date": "2025-12-07"
+  },
+  {
+    "customer_id": "CUST0012",
+    "customer_name": "Hemangini Lalla",
+    "email": "hemangini.lalla.0012@gmail.com",
+    "city": "Coimbatore",
+    "registration_date": "2026-01-21"
+  },
+  {
+    "customer_id": "CUST0013",
+    "customer_name": "Tripti Yadav",
+    "email": "tripti.yadav.0013@yahoo.in",
+    "city": "Chennai",
+    "registration_date": "2025-12-15"
+  },
+  {
+    "customer_id": "CUST0014",
+    "customer_name": "Kritika Brar",
+    "email": "kritika.brar.0014@gmail.com",
+    "city": "Bangalore",
+    "registration_date": "2026-04-12"
+  },
+  {
+    "customer_id": "CUST0015",
+    "customer_name": "Janaki Handa",
+    "email": "janaki.handa.0015@yahoo.in",
+    "city": "Hyderabad",
+    "registration_date": "2025-03-18"
+  },
+  {
+    "customer_id": "CUST0016",
+    "customer_name": "Chakradev Kari",
+    "email": "chakradev.kari.0016@outlook.com",
+    "city": "Chennai",
+    "registration_date": "2026-01-02"
+  },
+  {
+    "customer_id": "CUST0017",
+    "customer_name": "Fariq Kaul",
+    "email": "fariq.kaul.0017@outlook.com",
+    "city": "Coimbatore",
+    "registration_date": "2025-02-12"
+  },
+  {
+    "customer_id": "CUST0018",
+    "customer_name": "Lajita Mall",
+    "email": "lajita.mall.0018@outlook.com",
+    "city": "Chennai",
+    "registration_date": "2025-03-19"
+  },
+  {
+    "customer_id": "CUST0019",
+    "customer_name": "Janya Gaba",
+    "email": "janya.gaba.0019@yahoo.in",
+    "city": "Bangalore",
+    "registration_date": "2026-01-21"
+  },
+  {
+    "customer_id": "CUST0020",
+    "customer_name": "Isha Kadakia",
+    "email": "isha.kadakia.0020@yahoo.in",
+    "city": "Madurai",
+    "registration_date": "2026-10-09"
+  },
+  {
+    "customer_id": "CUST0021",
+    "customer_name": "Ekbal Garg",
+    "email": "ekbal.garg.0021@yahoo.in",
+    "city": "Madurai",
+    "registration_date": "2026-01-11"
+  },
+  {
+    "customer_id": "CUST0022",
+    "customer_name": "Nihal Shere",
+    "email": "nihal.shere.0022@yahoo.in",
+    "city": "Chennai",
+    "registration_date": "2026-11-14"
+  },
+  {
+    "customer_id": "CUST0023",
+    "customer_name": "Anamika Kanda",
+    "email": "anamika.kanda.0023@outlook.com",
+    "city": "Hyderabad",
+    "registration_date": "2026-09-12"
+  },
+  {
+    "customer_id": "CUST0024",
+    "customer_name": "Daksh Karnik",
+    "email": "daksh.karnik.0024@outlook.com",
+    "city": "Bangalore",
+    "registration_date": "2025-09-04"
+  },
+  {
+    "customer_id": "CUST0025",
+    "customer_name": "Diya Rattan",
+    "email": "diya.rattan.0025@yahoo.in",
+    "city": "Hyderabad",
+    "registration_date": "2026-01-20"
+  },
+  {
+    "customer_id": "CUST0026",
+    "customer_name": "Dominic Kakar",
+    "email": "dominic.kakar.0026@yahoo.in",
+    "city": "Chennai",
+    "registration_date": "2025-08-09"
+  },
+  {
+    "customer_id": "CUST0027",
+    "customer_name": "Simon Tata",
+    "email": "simon.tata.0027@gmail.com",
+    "city": "Coimbatore",
+    "registration_date": "2025-08-19"
+  },
+  {
+    "customer_id": "CUST0028",
+    "customer_name": "Tara Dhar",
+    "email": "tara.dhar.0028@yahoo.in",
+    "city": "Chennai",
+    "registration_date": "2026-02-11"
+  },
+  {
+    "customer_id": "CUST0029",
+    "customer_name": "Liam Koshy",
+    "email": "liam.koshy.0029@yahoo.in",
+    "city": "Madurai",
+    "registration_date": "2025-08-01"
+  },
+  {
+    "customer_id": "CUST0030",
+    "customer_name": "Priya Rastogi",
+    "email": "priya.rastogi.0030@example.com",
+    "city": "Bangalore",
+    "registration_date": "2026-10-30"
+  },
+  {
+    "customer_id": "CUST0031",
+    "customer_name": "Theodore Devi",
+    "email": "theodore.devi.0031@example.com",
+    "city": "Madurai",
+    "registration_date": "2026-10-17"
+  },
+  {
+    "customer_id": "CUST0032",
+    "customer_name": "Gavin Batta",
+    "email": "gavin.batta.0032@outlook.com",
+    "city": "Madurai",
+    "registration_date": "2025-09-25"
+  },
+  {
+    "customer_id": "CUST0033",
+    "customer_name": "Michael Dutta",
+    "email": "michael.dutta.0033@yahoo.in",
+    "city": "Hyderabad",
+    "registration_date": "2026-07-25"
+  },
+  {
+    "customer_id": "CUST0034",
+    "customer_name": "Devansh Rajan",
+    "email": "devansh.rajan.0034@example.com",
+    "city": "Coimbatore",
+    "registration_date": "2026-03-11"
+  },
+  {
+    "customer_id": "CUST0035",
+    "customer_name": "Upadhriti Wadhwa",
+    "email": "upadhriti.wadhwa.0035@outlook.com",
+    "city": "Hyderabad",
+    "registration_date": "2025-08-09"
+  },
+  {
+    "customer_id": "CUST0036",
+    "customer_name": "Advay Contractor",
+    "email": "advay.contractor.0036@gmail.com",
+    "city": "Chennai",
+    "registration_date": "2026-05-17"
+  },
+  {
+    "customer_id": "CUST0037",
+    "customer_name": "Harini Choudhury",
+    "email": "harini.choudhury.0037@outlook.com",
+    "city": "Madurai",
+    "registration_date": "2025-04-19"
+  },
+  {
+    "customer_id": "CUST0038",
+    "customer_name": "Radhika Dugar",
+    "email": "radhika.dugar.0038@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2026-11-24"
+  },
+  {
+    "customer_id": "CUST0039",
+    "customer_name": "Aarush Lall",
+    "email": "aarush.lall.0039@example.com",
+    "city": "Bangalore",
+    "registration_date": "2025-03-03"
+  },
+  {
+    "customer_id": "CUST0040",
+    "customer_name": "Yashica Cherian",
+    "email": "yashica.cherian.0040@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2026-08-30"
+  },
+  {
+    "customer_id": "CUST0041",
+    "customer_name": "Yashica Issac",
+    "email": "yashica.issac.0041@gmail.com",
+    "city": "Chennai",
+    "registration_date": "2025-09-11"
+  },
+  {
+    "customer_id": "CUST0042",
+    "customer_name": "Kashvi Edwin",
+    "email": "kashvi.edwin.0042@yahoo.in",
+    "city": "Coimbatore",
+    "registration_date": "2026-11-26"
+  },
+  {
+    "customer_id": "CUST0043",
+    "customer_name": "Ekiya Suresh",
+    "email": "ekiya.suresh.0043@yahoo.in",
+    "city": "Bangalore",
+    "registration_date": "2025-04-21"
+  },
+  {
+    "customer_id": "CUST0044",
+    "customer_name": "Isaac Patil",
+    "email": "isaac.patil.0044@example.com",
+    "city": "Chennai",
+    "registration_date": "2025-06-07"
+  },
+  {
+    "customer_id": "CUST0045",
+    "customer_name": "Wriddhish Bhardwaj",
+    "email": "wriddhish.bhardwaj.0045@outlook.com",
+    "city": "Hyderabad",
+    "registration_date": "2025-09-23"
+  },
+  {
+    "customer_id": "CUST0046",
+    "customer_name": "Farhan Chada",
+    "email": "farhan.chada.0046@yahoo.in",
+    "city": "Hyderabad",
+    "registration_date": "2025-04-15"
+  },
+  {
+    "customer_id": "CUST0047",
+    "customer_name": "Ekapad Walia",
+    "email": "ekapad.walia.0047@outlook.com",
+    "city": "Madurai",
+    "registration_date": "2026-09-12"
+  },
+  {
+    "customer_id": "CUST0048",
+    "customer_name": "Kabir Soman",
+    "email": "kabir.soman.0048@outlook.com",
+    "city": "Hyderabad",
+    "registration_date": "2026-01-14"
+  },
+  {
+    "customer_id": "CUST0049",
+    "customer_name": "Alka Wable",
+    "email": "alka.wable.0049@gmail.com",
+    "city": "Hyderabad",
+    "registration_date": "2026-06-24"
+  },
+  {
+    "customer_id": "CUST0050",
+    "customer_name": "Siddharth Zacharia",
+    "email": "siddharth.zacharia.0050@example.com",
+    "city": "Chennai",
+    "registration_date": "2025-11-24"
+  },
+  {
+    "customer_id": "CUST0051",
+    "customer_name": "Devika Rastogi",
+    "email": "devika.rastogi.0051@yahoo.in",
+    "city": "Coimbatore",
+    "registration_date": "2025-04-21"
+  },
+  {
+    "customer_id": "CUST0052",
+    "customer_name": "Raksha Varughese",
+    "email": "raksha.varughese.0052@gmail.com",
+    "city": "Madurai",
+    "registration_date": "2025-08-30"
+  },
+  {
+    "customer_id": "CUST0053",
+    "customer_name": "Jai Kota",
+    "email": "jai.kota.0053@gmail.com",
+    "city": "Chennai",
+    "registration_date": "2026-07-31"
+  },
+  {
+    "customer_id": "CUST0054",
+    "customer_name": "Devansh Nigam",
+    "email": "devansh.nigam.0054@gmail.com",
+    "city": "Hyderabad",
+    "registration_date": "2026-05-09"
+  },
+  {
+    "customer_id": "CUST0055",
+    "customer_name": "Victor Kannan",
+    "email": "victor.kannan.0055@outlook.com",
+    "city": "Bangalore",
+    "registration_date": "2025-05-05"
+  },
+  {
+    "customer_id": "CUST0056",
+    "customer_name": "Ekavir Bhargava",
+    "email": "ekavir.bhargava.0056@outlook.com",
+    "city": "Coimbatore",
+    "registration_date": "2026-07-13"
+  },
+  {
+    "customer_id": "CUST0057",
+    "customer_name": "Ekansh Balay",
+    "email": "ekansh.balay.0057@example.com",
+    "city": "Madurai",
+    "registration_date": "2026-06-21"
+  },
+  {
+    "customer_id": "CUST0058",
+    "customer_name": "Ekavir Varkey",
+    "email": "ekavir.varkey.0058@outlook.com",
+    "city": "Coimbatore",
+    "registration_date": "2026-07-03"
+  },
+  {
+    "customer_id": "CUST0059",
+    "customer_name": "Arya Sunder",
+    "email": "arya.sunder.0059@yahoo.in",
+    "city": "Bangalore",
+    "registration_date": "2026-02-09"
+  },
+  {
+    "customer_id": "CUST0060",
+    "customer_name": "Kevin Solanki",
+    "email": "kevin.solanki.0060@example.com",
+    "city": "Chennai",
+    "registration_date": "2026-06-10"
+  },
+  {
+    "customer_id": "CUST0061",
+    "customer_name": "Urvashi Ray",
+    "email": "urvashi.ray.0061@outlook.com",
+    "city": "Chennai",
+    "registration_date": "2025-09-07"
+  },
+  {
+    "customer_id": "CUST0062",
+    "customer_name": "Girindra Chatterjee",
+    "email": "girindra.chatterjee.0062@gmail.com",
+    "city": "Hyderabad",
+    "registration_date": "2025-12-09"
+  },
+  {
+    "customer_id": "CUST0063",
+    "customer_name": "Irya Sampath",
+    "email": "irya.sampath.0063@outlook.com",
+    "city": "Hyderabad",
+    "registration_date": "2026-07-18"
+  },
+  {
+    "customer_id": "CUST0064",
+    "customer_name": "Unni Bhagat",
+    "email": "unni.bhagat.0064@gmail.com",
+    "city": "Chennai",
+    "registration_date": "2025-08-10"
+  },
+  {
+    "customer_id": "CUST0065",
+    "customer_name": "Darsh Rau",
+    "email": "darsh.rau.0065@gmail.com",
+    "city": "Madurai",
+    "registration_date": "2026-12-22"
+  },
+  {
+    "customer_id": "CUST0066",
+    "customer_name": "Ikbal Kothari",
+    "email": "ikbal.kothari.0066@gmail.com",
+    "city": "Coimbatore",
+    "registration_date": "2025-03-07"
+  },
+  {
+    "customer_id": "CUST0067",
+    "customer_name": "Ranveer Yadav",
+    "email": "ranveer.yadav.0067@outlook.com",
+    "city": "Coimbatore",
+    "registration_date": "2025-03-10"
+  },
+  {
+    "customer_id": "CUST0068",
+    "customer_name": "Logan Sami",
+    "email": "logan.sami.0068@example.com",
+    "city": "Madurai",
+    "registration_date": "2026-11-13"
+  },
+  {
+    "customer_id": "CUST0069",
+    "customer_name": "Arya Shere",
+    "email": "arya.shere.0069@outlook.com",
+    "city": "Hyderabad",
+    "registration_date": "2026-07-03"
+  },
+  {
+    "customer_id": "CUST0070",
+    "customer_name": "Faqid Savant",
+    "email": "faqid.savant.0070@example.com",
+    "city": "Madurai",
+    "registration_date": "2026-08-10"
+  },
+  {
+    "customer_id": "CUST0071",
+    "customer_name": "Chandresh Zachariah",
+    "email": "chandresh.zachariah.0071@example.com",
+    "city": "Madurai",
+    "registration_date": "2026-04-26"
+  },
+  {
+    "customer_id": "CUST0072",
+    "customer_name": "Girik Khalsa",
+    "email": "girik.khalsa.0072@gmail.com",
+    "city": "Bangalore",
+    "registration_date": "2025-04-03"
+  },
+  {
+    "customer_id": "CUST0073",
+    "customer_name": "Niharika Sunder",
+    "email": "niharika.sunder.0073@example.com",
+    "city": "Bangalore",
+    "registration_date": "2025-12-25"
+  },
+  {
+    "customer_id": "CUST0074",
+    "customer_name": "Tanay Rattan",
+    "email": "tanay.rattan.0074@gmail.com",
+    "city": "Chennai",
+    "registration_date": "2026-04-20"
+  },
+  {
+    "customer_id": "CUST0075",
+    "customer_name": "Nitesh Raghavan",
+    "email": "nitesh.raghavan.0075@example.com",
+    "city": "Coimbatore",
+    "registration_date": "2025-02-28"
+  },
+  {
+    "customer_id": "CUST0076",
+    "customer_name": "Madhavi Lanka",
+    "email": "madhavi.lanka.0076@outlook.com",
+    "city": "Madurai",
+    "registration_date": "2025-04-18"
+  },
+  {
+    "customer_id": "CUST0077",
+    "customer_name": "Bhavika Sampath",
+    "email": "bhavika.sampath.0077@example.com",
+    "city": "Madurai",
+    "registration_date": "2025-07-10"
+  },
+  {
+    "customer_id": "CUST0078",
+    "customer_name": "Mohammed Gupta",
+    "email": "mohammed.gupta.0078@outlook.com",
+    "city": "Coimbatore",
+    "registration_date": "2026-03-05"
+  },
+  {
+    "customer_id": "CUST0079",
+    "customer_name": "Teerth Bhardwaj",
+    "email": "teerth.bhardwaj.0079@outlook.com",
+    "city": "Chennai",
+    "registration_date": "2026-04-15"
+  },
+  {
+    "customer_id": "CUST0080",
+    "customer_name": "Dipta Bhandari",
+    "email": "dipta.bhandari.0080@gmail.com",
+    "city": "Chennai",
+    "registration_date": "2026-03-26"
+  },
+  {
+    "customer_id": "CUST0081",
+    "customer_name": "Vansha Thakkar",
+    "email": "vansha.thakkar.0081@gmail.com",
+    "city": "Chennai",
+    "registration_date": "2026-10-26"
+  },
+  {
+    "customer_id": "CUST0082",
+    "customer_name": "Dakshesh Trivedi",
+    "email": "dakshesh.trivedi.0082@outlook.com",
+    "city": "Bangalore",
+    "registration_date": "2025-08-27"
+  },
+  {
+    "customer_id": "CUST0083",
+    "customer_name": "Quincy Biswas",
+    "email": "quincy.biswas.0083@example.com",
+    "city": "Madurai",
+    "registration_date": "2026-05-09"
+  },
+  {
+    "customer_id": "CUST0084",
+    "customer_name": "Wahab Raval",
+    "email": "wahab.raval.0084@gmail.com",
+    "city": "Madurai",
+    "registration_date": "2026-02-11"
+  },
+  {
+    "customer_id": "CUST0085",
+    "customer_name": "Yatin Baral",
+    "email": "yatin.baral.0085@gmail.com",
+    "city": "Bangalore",
+    "registration_date": "2026-01-20"
+  },
+  {
+    "customer_id": "CUST0086",
+    "customer_name": "Oni Virk",
+    "email": "oni.virk.0086@example.com",
+    "city": "Coimbatore",
+    "registration_date": "2025-09-25"
+  },
+  {
+    "customer_id": "CUST0087",
+    "customer_name": "Advika Jayaraman",
+    "email": "advika.jayaraman.0087@example.com",
+    "city": "Madurai",
+    "registration_date": "2026-03-06"
+  },
+  {
+    "customer_id": "CUST0088",
+    "customer_name": "William Lanka",
+    "email": "william.lanka.0088@yahoo.in",
+    "city": "Madurai",
+    "registration_date": "2025-07-10"
+  },
+  {
+    "customer_id": "CUST0089",
+    "customer_name": "Karan Mital",
+    "email": "karan.mital.0089@gmail.com",
+    "city": "Coimbatore",
+    "registration_date": "2025-02-25"
+  },
+  {
+    "customer_id": "CUST0090",
+    "customer_name": "Diya Bora",
+    "email": "diya.bora.0090@gmail.com",
+    "city": "Hyderabad",
+    "registration_date": "2025-02-24"
+  },
+  {
+    "customer_id": "CUST0091",
+    "customer_name": "Tara Chaudhry",
+    "email": "tara.chaudhry.0091@outlook.com",
+    "city": "Chennai",
+    "registration_date": "2026-04-30"
+  },
+  {
+    "customer_id": "CUST0092",
+    "customer_name": "Tanay Toor",
+    "email": "tanay.toor.0092@gmail.com",
+    "city": "Madurai",
+    "registration_date": "2026-06-01"
+  },
+  {
+    "customer_id": "CUST0093",
+    "customer_name": "Kevin Palla",
+    "email": "kevin.palla.0093@gmail.com",
+    "city": "Madurai",
+    "registration_date": "2025-03-08"
+  },
+  {
+    "customer_id": "CUST0094",
+    "customer_name": "Yash Pingle",
+    "email": "yash.pingle.0094@gmail.com",
+    "city": "Hyderabad",
+    "registration_date": "2026-02-14"
+  },
+  {
+    "customer_id": "CUST0095",
+    "customer_name": "Nakul Sarma",
+    "email": "nakul.sarma.0095@gmail.com",
+    "city": "Hyderabad",
+    "registration_date": "2025-09-06"
+  },
+  {
+    "customer_id": "CUST0096",
+    "customer_name": "Abhiram Mistry",
+    "email": "abhiram.mistry.0096@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2025-03-21"
+  },
+  {
+    "customer_id": "CUST0097",
+    "customer_name": "Krish Lalla",
+    "email": "krish.lalla.0097@yahoo.in",
+    "city": "Coimbatore",
+    "registration_date": "2026-07-29"
+  },
+  {
+    "customer_id": "CUST0098",
+    "customer_name": "Hredhaan Dugal",
+    "email": "hredhaan.dugal.0098@yahoo.in",
+    "city": "Madurai",
+    "registration_date": "2025-07-25"
+  },
+  {
+    "customer_id": "CUST0099",
+    "customer_name": "Baghyawati Kade",
+    "email": "baghyawati.kade.0099@example.com",
+    "city": "Madurai",
+    "registration_date": "2025-09-25"
+  },
+  {
+    "customer_id": "CUST0100",
+    "customer_name": "Samar Lalla",
+    "email": "samar.lalla.0100@yahoo.in",
+    "city": "Bangalore",
+    "registration_date": "2026-11-15"
+  }
+]

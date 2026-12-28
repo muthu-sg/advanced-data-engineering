@@ -1,0 +1,212 @@
+[
+  {
+    "product_id": "PROD0001",
+    "product_name": "Wireless Bluetooth Earbuds",
+    "category": "Electronics",
+    "price": 2605.62,
+    "stock_quantity": 394
+  },
+  {
+    "product_id": "PROD0002",
+    "product_name": "27-Inch Full HD Monitor",
+    "category": "Electronics",
+    "price": 18484.87,
+    "stock_quantity": 14
+  },
+  {
+    "product_id": "PROD0003",
+    "product_name": "Mechanical Gaming Keyboard",
+    "category": "Electronics",
+    "price": 4561.28,
+    "stock_quantity": 298
+  },
+  {
+    "product_id": "PROD0004",
+    "product_name": "Portable SSD 1TB",
+    "category": "Electronics",
+    "price": 9983.39,
+    "stock_quantity": 47
+  },
+  {
+    "product_id": "PROD0005",
+    "product_name": "Smart Fitness Watch",
+    "category": "Electronics",
+    "price": 8375.34,
+    "stock_quantity": 269
+  },
+  {
+    "product_id": "PROD0006",
+    "product_name": "USB-C Fast Charger 65W",
+    "category": "Electronics",
+    "price": 1676.36,
+    "stock_quantity": 487
+  },
+  {
+    "product_id": "PROD0007",
+    "product_name": "Cotton Slim-Fit Shirt",
+    "category": "Fashion",
+    "price": 1287.61,
+    "stock_quantity": 45
+  },
+  {
+    "product_id": "PROD0008",
+    "product_name": "Classic Denim Jeans",
+    "category": "Fashion",
+    "price": 3233.39,
+    "stock_quantity": 199
+  },
+  {
+    "product_id": "PROD0009",
+    "product_name": "Lightweight Running Shoes",
+    "category": "Fashion",
+    "price": 2996.46,
+    "stock_quantity": 234
+  },
+  {
+    "product_id": "PROD0010",
+    "product_name": "Hooded Fleece Sweatshirt",
+    "category": "Fashion",
+    "price": 2616.37,
+    "stock_quantity": 370
+  },
+  {
+    "product_id": "PROD0011",
+    "product_name": "Formal Linen Trousers",
+    "category": "Fashion",
+    "price": 2043.53,
+    "stock_quantity": 423
+  },
+  {
+    "product_id": "PROD0012",
+    "product_name": "Canvas Everyday Backpack",
+    "category": "Fashion",
+    "price": 2176.16,
+    "stock_quantity": 14
+  },
+  {
+    "product_id": "PROD0013",
+    "product_name": "Electric Kettle 1.5L",
+    "category": "Home Appliances",
+    "price": 1967.58,
+    "stock_quantity": 293
+  },
+  {
+    "product_id": "PROD0014",
+    "product_name": "Mixer Grinder 750W",
+    "category": "Home Appliances",
+    "price": 3546.83,
+    "stock_quantity": 349
+  },
+  {
+    "product_id": "PROD0015",
+    "product_name": "Digital Air Fryer 4L",
+    "category": "Home Appliances",
+    "price": 4516.93,
+    "stock_quantity": 459
+  },
+  {
+    "product_id": "PROD0016",
+    "product_name": "Steam Iron 2000W",
+    "category": "Home Appliances",
+    "price": 1507.87,
+    "stock_quantity": 69
+  },
+  {
+    "product_id": "PROD0017",
+    "product_name": "Automatic Drip Coffee Maker",
+    "category": "Home Appliances",
+    "price": 6002.71,
+    "stock_quantity": 390
+  },
+  {
+    "product_id": "PROD0018",
+    "product_name": "HEPA Air Purifier",
+    "category": "Home Appliances",
+    "price": 11978.01,
+    "stock_quantity": 149
+  },
+  {
+    "product_id": "PROD0019",
+    "product_name": "Designing Data-Intensive Applications",
+    "category": "Books",
+    "price": 804.97,
+    "stock_quantity": 117
+  },
+  {
+    "product_id": "PROD0020",
+    "product_name": "Fundamentals of Data Engineering",
+    "category": "Books",
+    "price": 958.52,
+    "stock_quantity": 114
+  },
+  {
+    "product_id": "PROD0021",
+    "product_name": "Python for Data Analysis",
+    "category": "Books",
+    "price": 893.75,
+    "stock_quantity": 446
+  },
+  {
+    "product_id": "PROD0022",
+    "product_name": "Learning Spark 2nd Edition",
+    "category": "Books",
+    "price": 844.46,
+    "stock_quantity": 260
+  },
+  {
+    "product_id": "PROD0023",
+    "product_name": "Delta Lake: Up and Running",
+    "category": "Books",
+    "price": 737.37,
+    "stock_quantity": 474
+  },
+  {
+    "product_id": "PROD0024",
+    "product_name": "Clean Code",
+    "category": "Books",
+    "price": 880.59,
+    "stock_quantity": 57
+  },
+  {
+    "product_id": "PROD0025",
+    "product_name": "Polarized Aviator Sunglasses",
+    "category": "Accessories",
+    "price": 1840.71,
+    "stock_quantity": 434
+  },
+  {
+    "product_id": "PROD0026",
+    "product_name": "RFID Leather Wallet",
+    "category": "Accessories",
+    "price": 986.35,
+    "stock_quantity": 11
+  },
+  {
+    "product_id": "PROD0027",
+    "product_name": "Insulated Steel Water Bottle 1L",
+    "category": "Accessories",
+    "price": 765.85,
+    "stock_quantity": 76
+  },
+  {
+    "product_id": "PROD0028",
+    "product_name": "Laptop Sleeve 15.6-Inch",
+    "category": "Accessories",
+    "price": 1217.97,
+    "stock_quantity": 144
+  },
+  {
+    "product_id": "PROD0029",
+    "product_name": "Braided HDMI 2.1 Cable 2m",
+    "category": "Accessories",
+    "price": 454.03,
+    "stock_quantity": 236
+  },
+  {
+    "product_id": "PROD0030",
+    "product_name": "Ergonomic Aluminum Phone Stand",
+    "category": "Accessories",
+    "price": 840.34,
+    "stock_quantity": 228
+  }
+]

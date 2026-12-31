@@ -7,3 +7,6 @@ venv/
 .vscode/
 .DS_Store
 *.log
+
+# Exclude original generated dataset
+/data/ecommerce_orders.csv

@@ -10,3 +10,6 @@ venv/
 
 # Exclude original generated dataset
 /data/ecommerce_orders.csv
+
+# Exclude original Databricks SQL query notebooks
+/New Query *.dbquery.ipynb

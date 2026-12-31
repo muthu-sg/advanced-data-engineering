@@ -159,3 +159,151 @@ All phases below are **planned** and not yet implemented:
 6. **Phase 6 — Automation & CI/CD:**
    - Add GitHub Actions workflows for linting, automated testing, and deployment validation.
    - Orchestrate scheduled pipeline execution.
+
+# Advanced Data Engineering Project
+
+## Project Overview
+
+This project demonstrates an end-to-end E-commerce Data Engineering pipeline using Databricks, PySpark, Delta Lake, and GitHub.
+
+The project follows the Medallion Architecture:
+
+- **Bronze Layer:** Raw data ingestion.
+- **Silver Layer:** Data cleaning and transformation.
+- **Gold Layer:** Business analytics and aggregations.
+
+## Technologies Used
+
+- Python
+- PySpark
+- Databricks
+- Delta Lake
+- Delta Change Data Feed (CDF)
+- Structured Streaming
+- Auto Loader
+- Unity Catalog
+- SQL
+- Git and GitHub
+- Antigravity IDE
+
+## Project Notebook Structure
+
+| Notebook | Description |
+|---|---|
+| 02_bronze_ingestion | Loads raw e-commerce order data into Bronze. |
+| 03_silver_transformation | Cleans and transforms Bronze data into Silver. |
+| 04_gold_analytics | Creates business analytics tables. |
+| 05_autoloader_ingestion | Ingests new files using Databricks Auto Loader. |
+| 06_silver_autoloader | Transforms Auto Loader Bronze data into Silver. |
+| 07_gold_autoloader | Generates Gold analytics from Auto Loader Silver. |
+| 08_incremental_silver | Demonstrates Delta MERGE for Silver upserts. |
+| 09_incremental_gold | Demonstrates Gold aggregation and MERGE. |
+| 10_streaming_silver | Processes Bronze data using Structured Streaming. |
+| 11_gold_streaming | Creates Gold analytics from streaming Silver data. |
+| 12_enable_cdf | Enables Delta Change Data Feed. |
+| 13_gold_cdf | Demonstrates incremental Gold updates using CDF. |
+| 14_scd_type1 | Implements Slowly Changing Dimension Type 1. |
+| 15_scd_type2 | Implements Slowly Changing Dimension Type 2. |
+| 16_scd2_automation | Automates SCD Type 2 processing using Python functions. |
+| 17_scd2_with_cdc | Integrates CDC changes with SCD Type 2. |
+| 18_incremental_cdc_scd2 | Implements incremental CDC processing with checkpoints, audit logs, and recovery testing. |
+| generate_new_orders | Generates new synthetic e-commerce orders. |
+
+## Databricks Tables
+
+### Bronze
+- workspace.ecommerce.bronze_orders
+- workspace.ecommerce.bronze_autoloader_orders
+
+### Silver
+- workspace.ecommerce.silver_orders
+- workspace.ecommerce.silver_autoloader_orders
+- workspace.ecommerce.silver_streaming_orders
+
+### Gold
+- workspace.ecommerce.gold_product_sales
+- workspace.ecommerce.gold_city_sales
+- workspace.ecommerce.gold_payment_sales
+- workspace.ecommerce.gold_incremental_product_sales
+- workspace.ecommerce.gold_cdf_product_sales
+
+### Customer Dimension and CDC
+- workspace.ecommerce.dim_customers
+- workspace.ecommerce.dim_customers_scd2
+- workspace.ecommerce.customer_source_cdc
+
+### Checkpoint and Audit
+- workspace.ecommerce.cdf_processing_checkpoint
+- workspace.ecommerce.scd2_cdc_checkpoint
+- workspace.ecommerce.scd2_processing_audit
+
+## Incremental CDC with SCD Type 2
+
+### Main Features
+
+- Delta Change Data Feed.
+- Incremental CDC processing.
+- Version-based checkpoint management.
+- SCD Type 2 historical tracking.
+- New customer insertion.
+- Changed customer detection.
+- Duplicate and NULL validation.
+- Historical record expiration.
+- Audit logging.
+- Failure and retry status tracking.
+- Checkpoint consistency verification.
+- Duplicate-processing prevention.
+- Handling maintenance-only versions with no data changes.
+
+### Processing Flow
+
+1. Read the last processed source version from the checkpoint table.
+2. Identify the latest source-table version.
+3. Read only the new CDF version range.
+4. Extract insert and update postimage records.
+5. Validate customer IDs and duplicate records.
+6. Detect changed and new customers.
+7. Expire old SCD Type 2 records.
+8. Insert new current customer records.
+9. Update the checkpoint after successful processing.
+10. Record batch processing information in the audit table.
+
+### Source Table
+
+`workspace.ecommerce.customer_source_cdc`
+
+### Target Table
+
+`workspace.ecommerce.dim_customers_scd2`
+
+### Checkpoint Table
+
+`workspace.ecommerce.scd2_cdc_checkpoint`
+
+### Audit Table
+
+`workspace.ecommerce.scd2_processing_audit`
+
+## Final SCD Type 2 Results
+
+| Metric | Result |
+|---|---:|
+| Total customers | 6 |
+| Total history records | 15 |
+| Current records | 6 |
+| Expired records | 9 |
+| Latest processed version | 9 |
+
+### Reliability Testing
+
+- Verified customer history preservation.
+- Tested customer updates using CDC.
+- Tested failure and retry status transitions using a simulated batch.
+- Verified checkpoint consistency.
+- Verified that maintenance-only version 9 had zero CDC records.
+- Confirmed exactly one current record per customer.
+
+## Project Status
+
+The project demonstrates batch ingestion, incremental processing, streaming, Delta Lake, CDC, and SCD Type 1 and Type 2 implementations.
+

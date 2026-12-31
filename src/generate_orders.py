@@ -50,14 +50,27 @@ def generate_orders(num_orders=NUM_ORDERS):
     return pd.DataFrame(orders)
 
 
+
 if __name__ == "__main__":
 
-    df = generate_orders()
+    from datetime import datetime
 
-    output_path = "/tmp/ecommerce_orders.csv"
+    df = generate_orders(10)
+
+    filename = (
+        "orders_cdf_"
+        + datetime.now().strftime("%Y%m%d_%H%M%S")
+        + ".csv"
+    )
+
+    output_path = (
+        "/Volumes/workspace/ecommerce/raw_orders/"
+        + filename
+    )
 
     df.to_csv(output_path, index=False)
 
     print("Orders generated:", len(df))
     print("CSV saved:", output_path)
     print(df.head())
+
